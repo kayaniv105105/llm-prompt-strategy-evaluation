@@ -185,3 +185,5 @@ Running: /voc/work/.venv/bin/python -m pip install -r /voc/work/AI-RAG_MP1_Promp
 2026-11-07 09:03:59.974 [info] Active interpreter [/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb]:  /voc/work/.venv/bin/python
 2026-11-07 09:12:21.001 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
 2026-11-07 09:12:21.002 [info] shell: bash
+2026-11-07 09:48:31.921 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-07 09:48:31.922 [info] shell: bash

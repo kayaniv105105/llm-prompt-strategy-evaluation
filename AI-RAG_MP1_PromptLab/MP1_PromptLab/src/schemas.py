@@ -9,3 +9,17 @@ class JobExtraction(BaseModel):
     years_experience_required: int | None = Field(
         description="Minimum required experience in years, or None"
     )
+
+
+class JudgeEvaluation(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    score: int = Field(
+        ge=1,
+        le=25,
+        description="Overall extraction quality score from 1 to 25"
+    )
+    rationale: str = Field(
+        description="Brief explanation of the score"
+    )
+

@@ -185,43 +185,43 @@ def structured_prompt(snippet: str) -> dict:
 # --------------------------------------------------
 
 def cot_prompt(snippet: str) -> dict:
-    """
-    Ask the model to carefully reason through the extraction
-    before producing the final structured response.
-    """
-
-    system_prompt = """
-    You are a careful job description analysis assistant.
-
-    Analyze the job description step by step before
-    producing the final extraction.
-
-    Consider the following:
-    1. Identify the hiring company.
-    2. Identify the exact job title.
-    3. Locate the experience requirement.
-    4. Interpret approximate or written numbers.
-    5. For experience ranges, select the minimum.
-    6. Distinguish zero experience from missing information.
-
-    Use null if no experience requirement is specified.
-    Use 0 if fresh graduates are accepted.
-
-    Return only the final valid JSON object.
-    Do not include your internal reasoning.
-    """
-
-    user_prompt = f"""
-    Carefully analyse this job description and extract
-    the required fields:
-
-    {snippet}
-    """
 
     return {
-        "system": system_prompt.strip(),
-        "user": user_prompt.strip()
+        "system": """
+You are an expert job posting information extraction assistant.
+
+Carefully analyse the job posting before producing your answer.
+
+Identify:
+1. The hiring company.
+2. The job title.
+3. The minimum years of experience required.
+
+Return only valid JSON using exactly these three keys:
+
+{
+    "company": "string",
+    "role": "string",
+    "years_experience_required": 5
+}
+
+Rules:
+- Use null if experience is not specified.
+- Use 0 if fresh graduates are explicitly welcome.
+- For experience ranges, use the minimum value.
+- Convert written numbers into integers.
+- Do not add extra fields.
+- Do not include explanations or Markdown.
+- Do not expose your reasoning.
+""",
+        "user": f"""
+Analyse the following job posting and return the extraction:
+
+{snippet}
+"""
     }
+
+
 
 
 # --------------------------------------------------

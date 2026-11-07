@@ -256,3 +256,140 @@ Workspace folder /voc/work
 09:19:14.053 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v35986973164b19ed5dceb2d66ba3203a40a0bc47d.json
     > cwd: ~/AI-RAG_MP1_PromptLab
 09:19:17.881 [info] Restarted 5a9e0f69-2a85-4498-8362-82f69eadfa05
+09:47:18.786 [warn] Cell completed with errors [Iu [Error]: name 'cot_prompt' is not defined
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'cot_prompt' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[15], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m cot_messages \x1B[38;5;241m=\x1B[39m \x1B[43mcot_prompt\x1B[49m(snippets[\x1B[38;5;241m0\x1B[39m][\x1B[38;5;124m"\x1B[39m\x1B[38;5;124msnippet\x1B[39m\x1B[38;5;124m"\x1B[39m])\n' +
+      '\x1B[1;32m      3\x1B[0m cot_test \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;01mawait\x1B[39;00m call_llm(\n' +
+      '\x1B[1;32m      4\x1B[0m     prompt_messages\x1B[38;5;241m=\x1B[39mcot_messages,\n' +
+      '\x1B[1;32m      5\x1B[0m     strategy_name\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mcot\x1B[39m\x1B[38;5;124m"\x1B[39m,\n' +
+      '\x1B[1;32m      6\x1B[0m     snippet_id\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mj01\x1B[39m\x1B[38;5;124m"\x1B[39m,\n' +
+      '\x1B[1;32m      7\x1B[0m )\n' +
+      '\x1B[1;32m      9\x1B[0m \x1B[38;5;28mprint\x1B[39m(cot_test[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mraw_response\x1B[39m\x1B[38;5;124m"\x1B[39m])\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'cot_prompt' is not defined"
+  ]
+}
+09:48:31.362 [info] Restart requested ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:48:32.019 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:48:32.050 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v36fceea2cab102de4f88febd2947dbfeeeda067a8.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+09:48:36.425 [info] Restarted 5a9e0f69-2a85-4498-8362-82f69eadfa05
+09:48:41.412 [warn] Cell completed with errors [Iu [Error]: No module named 'src'
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'ModuleNotFoundError',
+  evalue: "No module named 'src'",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mModuleNotFoundError\x1B[0m                       Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[1], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mprompts\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m cot_prompt\n' +
+      '\x1B[1;32m      2\x1B[0m cot_messages \x1B[38;5;241m=\x1B[39m cot_prompt(snippets[\x1B[38;5;241m0\x1B[39m][\x1B[38;5;124m"\x1B[39m\x1B[38;5;124msnippet\x1B[39m\x1B[38;5;124m"\x1B[39m])\n' +
+      '\x1B[1;32m      4\x1B[0m cot_test \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;01mawait\x1B[39;00m call_llm(\n' +
+      '\x1B[1;32m      5\x1B[0m     prompt_messages\x1B[38;5;241m=\x1B[39mcot_messages,\n' +
+      '\x1B[1;32m      6\x1B[0m     strategy_name\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mcot\x1B[39m\x1B[38;5;124m"\x1B[39m,\n' +
+      '\x1B[1;32m      7\x1B[0m     snippet_id\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mj01\x1B[39m\x1B[38;5;124m"\x1B[39m,\n' +
+      '\x1B[1;32m      8\x1B[0m )\n',
+    "\x1B[0;31mModuleNotFoundError\x1B[0m: No module named 'src'"
+  ]
+}
+09:48:43.880 [warn] Cell completed with errors [Iu [Error]: name 'd' is not defined
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'd' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[4], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mprompts\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m STRATEGIES\n' +
+      '\x1B[1;32m      3\x1B[0m \x1B[38;5;66;03m# Select one sample job description\x1B[39;00m\n' +
+      '\x1B[1;32m      4\x1B[0m sample_snippet \x1B[38;5;241m=\x1B[39m snippets[\x1B[38;5;241m0\x1B[39m][\x1B[38;5;124m"\x1B[39m\x1B[38;5;124msnippet\x1B[39m\x1B[38;5;124m"\x1B[39m]\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/prompts.py:187\x1B[0m\n' +
+      '\x1B[1;32m    177\x1B[0m     \x1B[38;5;28;01mreturn\x1B[39;00m {\n' +
+      '\x1B[1;32m    178\x1B[0m         \x1B[38;5;124m"\x1B[39m\x1B[38;5;124msystem\x1B[39m\x1B[38;5;124m"\x1B[39m: system_prompt\x1B[38;5;241m.\x1B[39mstrip(),\n' +
+      '\x1B[1;32m    179\x1B[0m         \x1B[38;5;124m"\x1B[39m\x1B[38;5;124muser\x1B[39m\x1B[38;5;124m"\x1B[39m: user_prompt\x1B[38;5;241m.\x1B[39mstrip()\n' +
+      '\x1B[1;32m    180\x1B[0m     }\n' +
+      '\x1B[1;32m    183\x1B[0m \x1B[38;5;66;03m# --------------------------------------------------\x1B[39;00m\n' +
+      '\x1B[1;32m    184\x1B[0m \x1B[38;5;66;03m# 4. Chain-of-thought prompting\x1B[39;00m\n' +
+      '\x1B[1;32m    185\x1B[0m \x1B[38;5;66;03m# --------------------------------------------------\x1B[39;00m\n' +
+      '\x1B[0;32m--> 187\x1B[0m \x1B[43md\x1B[49m\n' +
+      '\x1B[1;32m    188\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21mcot_prompt\x1B[39m(snippet: \x1B[38;5;28mstr\x1B[39m) \x1B[38;5;241m-\x1B[39m\x1B[38;5;241m>\x1B[39m \x1B[38;5;28mdict\x1B[39m:\n' +
+      '\x1B[1;32m    190\x1B[0m     \x1B[38;5;28;01mreturn\x1B[39;00m {\n' +
+      '\x1B[1;32m    191\x1B[0m         \x1B[38;5;124m"\x1B[39m\x1B[38;5;124msystem\x1B[39m\x1B[38;5;124m"\x1B[39m: \x1B[38;5;124m"""\x1B[39m\n' +
+      '\x1B[1;32m    192\x1B[0m \x1B[38;5;124mYou are an expert job posting information extraction assistant.\x1B[39m\n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m    222\x1B[0m \x1B[38;5;124m"""\x1B[39m\n' +
+      '\x1B[1;32m    223\x1B[0m     }\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'd' is not defined"
+  ]
+}
+09:48:43.881 [warn] Cancel all remaining cells due to cancellation or failure in execution
+09:53:33.878 [warn] Cell completed with errors [Iu [Error]: cannot import name 'JudgeEvaluation' from 'src.schemas' (~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/schemas.py)
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'ImportError',
+  evalue: "cannot import name 'JudgeEvaluation' from 'src.schemas' (~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/schemas.py)",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mImportError\x1B[0m                               Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[20], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mllm_judge\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m judge_one_result\n' +
+      '\x1B[1;32m      3\x1B[0m j01_result \x1B[38;5;241m=\x1B[39m \x1B[38;5;28mnext\x1B[39m(\n' +
+      '\x1B[1;32m      4\x1B[0m     result\n' +
+      '\x1B[1;32m      5\x1B[0m     \x1B[38;5;28;01mfor\x1B[39;00m result \x1B[38;5;129;01min\x1B[39;00m all_evaluated_results\n' +
+      '\x1B[1;32m      6\x1B[0m     \x1B[38;5;28;01mif\x1B[39;00m result[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124msnippet_id\x1B[39m\x1B[38;5;124m"\x1B[39m] \x1B[38;5;241m==\x1B[39m \x1B[38;5;124m"\x1B[39m\x1B[38;5;124mj01\x1B[39m\x1B[38;5;124m"\x1B[39m\n' +
+      '\x1B[1;32m      7\x1B[0m     \x1B[38;5;129;01mand\x1B[39;00m result[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mstrategy\x1B[39m\x1B[38;5;124m"\x1B[39m] \x1B[38;5;241m==\x1B[39m \x1B[38;5;124m"\x1B[39m\x1B[38;5;124mzero_shot\x1B[39m\x1B[38;5;124m"\x1B[39m\n' +
+      '\x1B[1;32m      8\x1B[0m )\n' +
+      '\x1B[1;32m     10\x1B[0m j01_judge \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;01mawait\x1B[39;00m judge_one_result(\n' +
+      '\x1B[1;32m     11\x1B[0m     snippet\x1B[38;5;241m=\x1B[39msnippets[\x1B[38;5;241m0\x1B[39m][\x1B[38;5;124m"\x1B[39m\x1B[38;5;124msnippet\x1B[39m\x1B[38;5;124m"\x1B[39m],\n' +
+      '\x1B[1;32m     12\x1B[0m     golden_record\x1B[38;5;241m=\x1B[39mgolden[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mj01\x1B[39m\x1B[38;5;124m"\x1B[39m],\n' +
+      '\x1B[1;32m     13\x1B[0m     evaluated_result\x1B[38;5;241m=\x1B[39mj01_result,\n' +
+      '\x1B[1;32m     14\x1B[0m )\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/llm_judge.py:10\x1B[0m\n' +
+      '\x1B[1;32m      8\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mconfig\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m JUDGE_MODEL, API_TIMEOUT, MAX_CONCURRENCY\n' +
+      '\x1B[1;32m      9\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mllm_client\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m client\n' +
+      '\x1B[0;32m---> 10\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mschemas\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m JudgeEvaluation\n' +
+      '\x1B[1;32m     13\x1B[0m JUDGE_SYSTEM_PROMPT \x1B[38;5;241m=\x1B[39m \x1B[38;5;124m"""\x1B[39m\n' +
+      '\x1B[1;32m     14\x1B[0m \x1B[38;5;124mYou are an independent evaluator assessing structured information\x1B[39m\n' +
+      '\x1B[1;32m     15\x1B[0m \x1B[38;5;124mextracted from job postings.\x1B[39m\n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m     39\x1B[0m \x1B[38;5;124m}\x1B[39m\n' +
+      '\x1B[1;32m     40\x1B[0m \x1B[38;5;124m"""\x1B[39m\n' +
+      '\x1B[1;32m     43\x1B[0m \x1B[38;5;28;01masync\x1B[39;00m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21mjudge_one_result\x1B[39m(\n' +
+      '\x1B[1;32m     44\x1B[0m     snippet: \x1B[38;5;28mstr\x1B[39m,\n' +
+      '\x1B[1;32m     45\x1B[0m     golden_record: \x1B[38;5;28mdict\x1B[39m,\n' +
+      '\x1B[1;32m     46\x1B[0m     evaluated_result: \x1B[38;5;28mdict\x1B[39m,\n' +
+      '\x1B[1;32m     47\x1B[0m ) \x1B[38;5;241m-\x1B[39m\x1B[38;5;241m>\x1B[39m \x1B[38;5;28mdict\x1B[39m:\n',
+    "\x1B[0;31mImportError\x1B[0m: cannot import name 'JudgeEvaluation' from 'src.schemas' (~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/schemas.py)"
+  ]
+}
+09:55:02.994 [info] Restart requested ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:55:03.052 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:55:03.149 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3d1c78546b23024d16129a1aec07d23f7e036eeee.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+09:55:07.779 [info] Restarted 5a9e0f69-2a85-4498-8362-82f69eadfa05
+10:10:02.050 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+10:10:14.376 [warn] Cell completed with errors [Iu [Error]: name 'run_llm_judge' is not defined
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'run_llm_judge' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[17], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m all_judged_results \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;01mawait\x1B[39;00m run_llm_judge(\n' +
+      '\x1B[1;32m      2\x1B[0m     evaluated_results\x1B[38;5;241m=\x1B[39mall_evaluated_results,\n' +
+      '\x1B[1;32m      3\x1B[0m     snippets\x1B[38;5;241m=\x1B[39msnippets,\n' +
+      '\x1B[1;32m      4\x1B[0m     golden_by_id\x1B[38;5;241m=\x1B[39mgolden,\n' +
+      '\x1B[1;32m      5\x1B[0m )\n' +
+      '\x1B[1;32m      7\x1B[0m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mTotal judged results:\x1B[39m\x1B[38;5;124m"\x1B[39m, \x1B[38;5;28mlen\x1B[39m(all_judged_results))\n' +
+      '\x1B[1;32m      9\x1B[0m judge_errors \x1B[38;5;241m=\x1B[39m \x1B[38;5;28msum\x1B[39m(\n' +
+      '\x1B[1;32m     10\x1B[0m     \x1B[38;5;241m1\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m result \x1B[38;5;129;01min\x1B[39;00m all_judged_results\n' +
+      '\x1B[1;32m     11\x1B[0m     \x1B[38;5;28;01mif\x1B[39;00m result[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mjudge_error\x1B[39m\x1B[38;5;124m"\x1B[39m] \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m\n' +
+      '\x1B[1;32m     12\x1B[0m )\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'run_llm_judge' is not defined"
+  ]
+}
