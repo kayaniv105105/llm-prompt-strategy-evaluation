@@ -408,3 +408,161 @@
 	at Ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/markdown-language-features/dist/extension.js:3:6852)
 	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/markdown-language-features/dist/extension.js:3:6699)
 	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:16.586 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:16.586 [error] Error: ValueError: `column` parameter (70) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:16.893 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:16.894 [error] Error: ValueError: `column` parameter (76) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:17.687 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:17.687 [error] Error: ValueError: `column` parameter (76) is not in a valid range (0-5) for line 273 ('    )\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:26.225 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:26.226 [error] Error: ValueError: `column` parameter (111) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:27.527 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:27.527 [error] Error: ValueError: `column` parameter (100) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:29.028 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:29.028 [error] Error: ValueError: `column` parameter (50) is not in a valid range (0-29) for line 270 ('        result["snippet_id"],\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:07:29.402 [error] [ms-python.python] provider FAILED
+2026-11-07 11:07:29.402 [error] Error: ValueError: `column` parameter (39) is not in a valid range (0-5) for line 273 ('    )\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:08:20.690 [error] [ms-python.python] provider FAILED
+2026-11-07 11:08:20.690 [error] Error: ValueError: `column` parameter (39) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:08:53.455 [error] [ms-python.python] provider FAILED
+2026-11-07 11:08:53.455 [error] Error: ValueError: `column` parameter (42) is not in a valid range (0-38) for line 252 ('    judged_df.groupby("strategy").agg(\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:09:31.811 [error] [ms-python.python] provider FAILED
+2026-11-07 11:09:31.811 [error] Error: ValueError: `column` parameter (31) is not in a valid range (0-0) for line 189 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:09:37.541 [error] [ms-python.python] provider FAILED
+2026-11-07 11:09:37.541 [error] Error: ValueError: `column` parameter (35) is not in a valid range (0-26) for line 268 ('cot_test = await call_llm(\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:09:49.215 [error] [ms-python.python] provider FAILED
+2026-11-07 11:09:49.216 [error] Error: ValueError: `column` parameter (25) is not in a valid range (0-0) for line 189 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:09:56.140 [error] [ms-python.python] provider FAILED
+2026-11-07 11:09:56.141 [error] Error: ValueError: `column` parameter (34) is not in a valid range (0-0) for line 194 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:08.374 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:08.374 [error] Error: ValueError: `column` parameter (26) is not in a valid range (0-0) for line 275 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:08.553 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:08.554 [error] Error: ValueError: `column` parameter (29) is not in a valid range (0-26) for line 268 ('cot_test = await call_llm(\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:18.336 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:18.336 [error] Error: ValueError: `column` parameter (38) is not in a valid range (0-0) for line 206 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:26.580 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:26.580 [error] Error: ValueError: `column` parameter (41) is not in a valid range (0-22) for line 216 ('    snippets=snippets,\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:28.584 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:28.584 [error] Error: ValueError: `column` parameter (38) is not in a valid range (0-22) for line 216 ('    snippets=snippets,\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:29.560 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:29.560 [error] Error: ValueError: `column` parameter (36) is not in a valid range (0-0) for line 219 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:10:46.174 [error] [ms-python.python] provider FAILED
+2026-11-07 11:10:46.174 [error] Error: ValueError: `column` parameter (30) is not in a valid range (0-0) for line 260 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:17:31.920 [error] Error: Webview is disposed
+	at _N.assertNotDisposed (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:673:112640)
+	at get webview (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:673:111601)
+	at e6.emit (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/cweijan.vscode-office-4.0.5/out/extension.js:3358:69040)
+	at Rne.onLoadRepository (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/cweijan.vscode-office-4.0.5/out/extension.js:3358:65218)
+	at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+	at async /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/cweijan.vscode-office-4.0.5/out/extension.js:3358:63637
+	at async EventEmitter.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/cweijan.vscode-office-4.0.5/out/extension.js:3358:68994)
+2026-11-07 11:20:46.279 [error] [ms-python.python] provider FAILED
+2026-11-07 11:20:46.279 [error] Error: ValueError: `column` parameter (9) is not in a valid range (0-5) for line 273 ('    )\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:21:12.107 [error] [ms-python.python] provider FAILED
+2026-11-07 11:21:12.107 [error] Error: ValueError: `column` parameter (1) is not in a valid range (0-0) for line 196 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:21:51.708 [error] [ms-python.python] provider FAILED
+2026-11-07 11:21:51.708 [error] Error: ValueError: `column` parameter (43) is not in a valid range (0-0) for line 273 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:21:51.733 [error] [ms-python.python] provider FAILED
+2026-11-07 11:21:51.734 [error] Error: ValueError: `column` parameter (43) is not in a valid range (0-1) for line 272 (')\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)
+2026-11-07 11:21:59.898 [error] [ms-python.python] provider FAILED
+2026-11-07 11:21:59.898 [error] Error: ValueError: `column` parameter (34) is not in a valid range (0-0) for line 219 ('\n').
+	at ae (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2045190)
+	at oe (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2043156)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/out/client/extension.js:2:2039455)
+	at process.processImmediate (node:internal/timers:504:21)

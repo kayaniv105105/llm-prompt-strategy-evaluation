@@ -485,3 +485,469 @@ ValueError: `column` parameter (44) is not in a valid range (0-29) for line 385 
 2026-11-07 10:41:36.845 [info]   Message: ValueError: `column` parameter (44) is not in a valid range (0-29) for line 385 ('        result["judge_error"]\n').
   Code: -32603 
 [object Object]
+2026-11-07 11:07:16.579 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 911 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:70, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (70) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+
+2026-11-07 11:07:16.580 [info] [Error - 11:07:16 AM] Request textDocument/hover failed.
+2026-11-07 11:07:16.583 [info]   Message: ValueError: `column` parameter (70) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:07:16.887 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 912 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:76, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (76) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+
+2026-11-07 11:07:16.887 [info] [Error - 11:07:16 AM] Request textDocument/hover failed.
+2026-11-07 11:07:16.890 [info]   Message: ValueError: `column` parameter (76) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:07:17.679 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 913 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=3:76, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (76) is not in a valid range (0-5) for line 273 ('    )\n').
+
+2026-11-07 11:07:17.680 [info] [Error - 11:07:17 AM] Request textDocument/hover failed.
+2026-11-07 11:07:17.683 [info]   Message: ValueError: `column` parameter (76) is not in a valid range (0-5) for line 273 ('    )\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:07:26.218 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 928 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:111, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (111) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+
+2026-11-07 11:07:26.219 [info] [Error - 11:07:26 AM] Request textDocument/hover failed.
+2026-11-07 11:07:26.222 [info]   Message: ValueError: `column` parameter (111) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:07:27.519 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 929 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:100, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (100) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+
+2026-11-07 11:07:27.520 [info] [Error - 11:07:27 AM] Request textDocument/hover failed.
+2026-11-07 11:07:27.523 [info]   Message: ValueError: `column` parameter (100) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:07:29.020 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 931 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=0:50, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (50) is not in a valid range (0-29) for line 270 ('        result["snippet_id"],\n').
+
+2026-11-07 11:07:29.020 [info] [Error - 11:07:29 AM] Request textDocument/hover failed.
+2026-11-07 11:07:29.024 [info]   Message: ValueError: `column` parameter (50) is not in a valid range (0-29) for line 270 ('        result["snippet_id"],\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:07:29.395 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 932 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X41sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=3:39, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (39) is not in a valid range (0-5) for line 273 ('    )\n').
+
+2026-11-07 11:07:29.395 [info] [Error - 11:07:29 AM] Request textDocument/hover failed.
+2026-11-07 11:07:29.399 [info]   Message: ValueError: `column` parameter (39) is not in a valid range (0-5) for line 273 ('    )\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:08:20.681 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 987 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X52sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=2:39, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (39) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+
+2026-11-07 11:08:20.682 [info] [Error - 11:08:20 AM] Request textDocument/hover failed.
+2026-11-07 11:08:20.686 [info]   Message: ValueError: `column` parameter (39) is not in a valid range (0-29) for line 272 ('        result["judge_error"]\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:08:40.126 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1010"
+
+2026-11-07 11:08:53.447 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1023 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X36sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=9:42, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (42) is not in a valid range (0-38) for line 252 ('    judged_df.groupby("strategy").agg(\n').
+
+2026-11-07 11:08:53.448 [info] [Error - 11:08:53 AM] Request textDocument/hover failed.
+2026-11-07 11:08:53.452 [info]   Message: ValueError: `column` parameter (42) is not in a valid range (0-38) for line 252 ('    judged_df.groupby("strategy").agg(\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:09:31.789 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1063 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=5:31, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (31) is not in a valid range (0-0) for line 189 ('\n').
+
+2026-11-07 11:09:31.790 [info] [Error - 11:09:31 AM] Request textDocument/hover failed.
+2026-11-07 11:09:31.804 [info]   Message: ValueError: `column` parameter (31) is not in a valid range (0-0) for line 189 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:09:37.525 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1069 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X50sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=11:35, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (35) is not in a valid range (0-26) for line 268 ('cot_test = await call_llm(\n').
+
+2026-11-07 11:09:37.525 [info] [Error - 11:09:37 AM] Request textDocument/definition failed.
+2026-11-07 11:09:37.533 [info]   Message: ValueError: `column` parameter (35) is not in a valid range (0-26) for line 268 ('cot_test = await call_llm(\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:09:43.323 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1075"
+
+2026-11-07 11:09:48.227 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1079"
+
+2026-11-07 11:09:49.202 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1080 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=5:25, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (25) is not in a valid range (0-0) for line 189 ('\n').
+
+2026-11-07 11:09:49.202 [info] [Error - 11:09:49 AM] Request textDocument/hover failed.
+2026-11-07 11:09:49.208 [info]   Message: ValueError: `column` parameter (25) is not in a valid range (0-0) for line 189 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:09:56.123 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1089 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X23sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=10:34, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (34) is not in a valid range (0-0) for line 194 ('\n').
+
+2026-11-07 11:09:56.123 [info] [Error - 11:09:56 AM] Request textDocument/hover failed.
+2026-11-07 11:09:56.131 [info]   Message: ValueError: `column` parameter (34) is not in a valid range (0-0) for line 194 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:08.359 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1099 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X51sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=3:26, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (26) is not in a valid range (0-0) for line 275 ('\n').
+
+2026-11-07 11:10:08.360 [info] [Error - 11:10:08 AM] Request textDocument/definition failed.
+2026-11-07 11:10:08.367 [info]   Message: ValueError: `column` parameter (26) is not in a valid range (0-0) for line 275 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:08.539 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1100 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X50sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=11:29, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (29) is not in a valid range (0-26) for line 268 ('cot_test = await call_llm(\n').
+
+2026-11-07 11:10:08.540 [info] [Error - 11:10:08 AM] Request textDocument/definition failed.
+2026-11-07 11:10:08.547 [info]   Message: ValueError: `column` parameter (29) is not in a valid range (0-26) for line 268 ('cot_test = await call_llm(\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:18.321 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1108 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X24sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=10:38, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (38) is not in a valid range (0-0) for line 206 ('\n').
+
+2026-11-07 11:10:18.322 [info] [Error - 11:10:18 AM] Request textDocument/hover failed.
+2026-11-07 11:10:18.330 [info]   Message: ValueError: `column` parameter (38) is not in a valid range (0-0) for line 206 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:21.976 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1113"
+
+2026-11-07 11:10:26.565 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1116 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X30sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=7:41, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (41) is not in a valid range (0-22) for line 216 ('    snippets=snippets,\n').
+
+2026-11-07 11:10:26.566 [info] [Error - 11:10:26 AM] Request textDocument/hover failed.
+2026-11-07 11:10:26.573 [info]   Message: ValueError: `column` parameter (41) is not in a valid range (0-22) for line 216 ('    snippets=snippets,\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:28.569 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1118 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X30sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=7:38, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (38) is not in a valid range (0-22) for line 216 ('    snippets=snippets,\n').
+
+2026-11-07 11:10:28.570 [info] [Error - 11:10:28 AM] Request textDocument/hover failed.
+2026-11-07 11:10:28.577 [info]   Message: ValueError: `column` parameter (38) is not in a valid range (0-22) for line 216 ('    snippets=snippets,\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:29.545 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1119 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X30sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=10:36, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (36) is not in a valid range (0-0) for line 219 ('\n').
+
+2026-11-07 11:10:29.546 [info] [Error - 11:10:29 AM] Request textDocument/hover failed.
+2026-11-07 11:10:29.552 [info]   Message: ValueError: `column` parameter (36) is not in a valid range (0-0) for line 219 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:10:46.159 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1133 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#X36sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=7:30, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (30) is not in a valid range (0-0) for line 260 ('\n').
+
+2026-11-07 11:10:46.159 [info] [Error - 11:10:46 AM] Request textDocument/hover failed.
+2026-11-07 11:10:46.166 [info]   Message: ValueError: `column` parameter (30) is not in a valid range (0-0) for line 260 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:16:48.789 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1165"
+
+2026-11-07 11:18:59.404 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1215"
+
+2026-11-07 11:20:46.262 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1264 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#Y123sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=3:9, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (9) is not in a valid range (0-5) for line 273 ('    )\n').
+
+2026-11-07 11:20:46.263 [info] [Error - 11:20:46 AM] Request textDocument/definition failed.
+2026-11-07 11:20:46.270 [info]   Message: ValueError: `column` parameter (9) is not in a valid range (0-5) for line 273 ('    )\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:21:12.089 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1287 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#Y106sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=0:1, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (1) is not in a valid range (0-0) for line 196 ('\n').
+
+2026-11-07 11:21:12.089 [info] [Error - 11:21:12 AM] Request textDocument/hover failed.
+2026-11-07 11:21:12.099 [info]   Message: ValueError: `column` parameter (1) is not in a valid range (0-0) for line 196 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:21:51.690 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1325 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X51sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=1:43, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (43) is not in a valid range (0-0) for line 273 ('\n').
+
+2026-11-07 11:21:51.691 [info] [Error - 11:21:51 AM] Request textDocument/definition failed.
+2026-11-07 11:21:51.700 [info]   Message: ValueError: `column` parameter (43) is not in a valid range (0-0) for line 273 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:21:51.716 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1326 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X51sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=0:43, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (43) is not in a valid range (0-1) for line 272 (')\n').
+
+2026-11-07 11:21:51.717 [info] [Error - 11:21:51 AM] Request textDocument/definition failed.
+2026-11-07 11:21:51.726 [info]   Message: ValueError: `column` parameter (43) is not in a valid range (0-1) for line 272 (')\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:21:59.880 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 1330 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb#Y112sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=10:34, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (34) is not in a valid range (0-0) for line 219 ('\n').
+
+2026-11-07 11:21:59.880 [info] [Error - 11:21:59 AM] Request textDocument/hover failed.
+2026-11-07 11:21:59.890 [info]   Message: ValueError: `column` parameter (34) is not in a valid range (0-0) for line 219 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 11:22:08.629 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1341"
+
+2026-11-07 11:22:12.743 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1346"
+

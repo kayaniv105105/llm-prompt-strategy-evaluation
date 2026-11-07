@@ -393,3 +393,101 @@ Workspace folder /voc/work
     "\x1B[0;31mNameError\x1B[0m: name 'run_llm_judge' is not defined"
   ]
 }
+11:06:41.957 [info] Starting Kernel (Python Path: ~/.venv/bin/python, Venv, 3.10.14) for '~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb' (disableUI=false)
+11:06:42.640 [info] Process Execution: ~/.venv/bin/python -m pip list
+11:06:42.668 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:06:42.694 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v305fa705b0503f1327fe7b5e05315e6f02022afe3.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+11:06:47.725 [info] Kernel successfully started
+11:07:07.441 [warn] Cell completed with errors [Iu [Error]: invalid syntax (1874384747.py, line 3)
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'SyntaxError',
+  evalue: 'invalid syntax (1874384747.py, line 3)',
+  traceback: [
+    '\x1B[0;36m  Cell \x1B[0;32mIn[10], line 3\x1B[0;36m\x1B[0m\n' +
+      '\x1B[0;31m    This summary checks whether all 40 model responses were successfully parsed and validated.\x1B[0m\n' +
+      '\x1B[0m         ^\x1B[0m\n' +
+      '\x1B[0;31mSyntaxError\x1B[0m\x1B[0;31m:\x1B[0m invalid syntax\n'
+  ]
+}
+11:07:07.443 [warn] Cancel all remaining cells due to cancellation or failure in execution
+11:08:04.500 [warn] Cell completed with errors [Iu [Error]: name 'all_judged_results' is not defined
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'all_judged_results' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[11], line 3\x1B[0m\n' +
+      '\x1B[1;32m      1\x1B[0m \x1B[38;5;28;01mimport\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01mpandas\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mas\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01mpd\x1B[39;00m\n' +
+      '\x1B[0;32m----> 3\x1B[0m results_df \x1B[38;5;241m=\x1B[39m pd\x1B[38;5;241m.\x1B[39mDataFrame(\x1B[43mall_judged_results\x1B[49m)\n' +
+      '\x1B[1;32m      5\x1B[0m strategy_summary \x1B[38;5;241m=\x1B[39m (\n' +
+      '\x1B[1;32m      6\x1B[0m     results_df\x1B[38;5;241m.\x1B[39mgroupby(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mstrategy\x1B[39m\x1B[38;5;124m"\x1B[39m)\n' +
+      '\x1B[1;32m      7\x1B[0m     \x1B[38;5;241m.\x1B[39magg(\n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m     15\x1B[0m     \x1B[38;5;241m.\x1B[39mreset_index()\n' +
+      '\x1B[1;32m     16\x1B[0m )\n' +
+      '\x1B[1;32m     18\x1B[0m strategy_summary[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mparse_rate\x1B[39m\x1B[38;5;124m"\x1B[39m] \x1B[38;5;241m*\x1B[39m\x1B[38;5;241m=\x1B[39m \x1B[38;5;241m100\x1B[39m\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'all_judged_results' is not defined"
+  ]
+}
+11:09:45.363 [warn] Cell completed with errors [Iu [Error]: name 'call_llm' is not defined
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'call_llm' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[12], line 4\x1B[0m\n' +
+      '\x1B[1;32m      1\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mprompts\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m cot_prompt\n' +
+      '\x1B[1;32m      2\x1B[0m cot_messages \x1B[38;5;241m=\x1B[39m cot_prompt(snippets[\x1B[38;5;241m0\x1B[39m][\x1B[38;5;124m"\x1B[39m\x1B[38;5;124msnippet\x1B[39m\x1B[38;5;124m"\x1B[39m])\n' +
+      '\x1B[0;32m----> 4\x1B[0m cot_test \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;01mawait\x1B[39;00m call_llm(\n' +
+      '\x1B[1;32m      5\x1B[0m     prompt_messages\x1B[38;5;241m=\x1B[39mcot_messages,\n' +
+      '\x1B[1;32m      6\x1B[0m     strategy_name\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mcot\x1B[39m\x1B[38;5;124m"\x1B[39m,\n' +
+      '\x1B[1;32m      7\x1B[0m     snippet_id\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mj01\x1B[39m\x1B[38;5;124m"\x1B[39m,\n' +
+      '\x1B[1;32m      8\x1B[0m )\n' +
+      '\x1B[1;32m     10\x1B[0m \x1B[38;5;28mprint\x1B[39m(cot_test[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mraw_response\x1B[39m\x1B[38;5;124m"\x1B[39m])\n' +
+      '\x1B[1;32m     12\x1B[0m parsed, error \x1B[38;5;241m=\x1B[39m parse_extraction(cot_test[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mraw_response\x1B[39m\x1B[38;5;124m"\x1B[39m])\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'call_llm' is not defined"
+  ]
+}
+11:18:58.283 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.283 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.284 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.284 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.285 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.286 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.286 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.287 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.287 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.287 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.288 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.288 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.288 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.288 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.289 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.289 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:18:58.289 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:19:11.054 [info] Restart requested ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab_clean.ipynb
+11:19:11.794 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:19:11.816 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3cbd4ee9cdceb83831b0bc108907cf4c79fcb7e4e.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+11:19:23.960 [info] Restarted 6cd05b99-6641-428d-ba81-91c426663d0b
+11:19:43.526 [warn] Cell completed with errors [Iu [Error]: invalid syntax (1874384747.py, line 3)
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'SyntaxError',
+  evalue: 'invalid syntax (1874384747.py, line 3)',
+  traceback: [
+    '\x1B[0;36m  Cell \x1B[0;32mIn[10], line 3\x1B[0;36m\x1B[0m\n' +
+      '\x1B[0;31m    This summary checks whether all 40 model responses were successfully parsed and validated.\x1B[0m\n' +
+      '\x1B[0m         ^\x1B[0m\n' +
+      '\x1B[0;31mSyntaxError\x1B[0m\x1B[0;31m:\x1B[0m invalid syntax\n'
+  ]
+}
+11:19:43.527 [warn] Cancel all remaining cells due to cancellation or failure in execution
+11:26:45.803 [info] Starting Kernel (Python Path: ~/.venv/bin/python, Venv, 3.10.14) for '~/AI-RAG_MP1_PromptLab/prompt_lab.ipynb' (disableUI=false)
+11:26:45.828 [info] Process Execution: ~/.venv/bin/python -m pip list
+11:26:45.853 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:26:45.986 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3df9e0c29de255524ed036adea367eac80d1fe5aa.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+11:26:55.131 [info] Kernel successfully started

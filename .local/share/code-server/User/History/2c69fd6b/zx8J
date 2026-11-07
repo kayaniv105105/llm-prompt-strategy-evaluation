@@ -1,0 +1,79 @@
+new change
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+# Your branch is up to date with 'origin/master'.
+#
+# Changes to be committed:
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-103cd4aadfec29f0f917d1c4db248ac536c813a8919af92c87c3f20530c926de.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-122184571a33d29d8e4e16c7180f5c663a6102e3930410bc2bb8acccc8559dd6.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-1fe35e60ecb9eba96babd187a2993aa9df033f95431bfca6964a5b1195882eda.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-34aeb54460e12fe08fd47d1a6fb9b55e3cbc68cfd034e87c6e252e8091fa32b1.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-57fb4ee273312d05f21512a811d90f1cc1c4762cfa92e6b1658e6875749d2536.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-674644ef1e6b6cd5a7ea070760da41fda197acc233e7992f4227436c1771b2ca.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-70e6139f0243b3a405cd4f11963aab5c1f6a123d18137ee273c4847e6716bd10.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-885d02572522d5659e8158fd3e814a8372c9d83fb6a6cf907c89a96f98be02b8.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-8aa8541f0b329bc5595b066927cd12c425acd72c170cfdf92a7528344baa2c54.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-952b043595e30dcf0b66e7b6eadf2685a9c857ef0665259434349264ef71b355.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-e479dcbc2ba96fa3ea52dbdc7e27634169ca112f8d961a1fb8cf4e0b715a74a8.pkl
+#	new file:   .local/share/code-server/User/History/2c69fd6b/Dser
+#	modified:   .local/share/code-server/User/History/2c69fd6b/entries.json
+#	deleted:    .local/share/code-server/User/History/5681312f/07RU.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/0kvw.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/3JH6.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/3eAz.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/3h5a.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/4DOL.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/7o4p.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/8Jy8.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/44dM.ipynb -> .local/share/code-server/User/History/5681312f/98gA.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/EG4V.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/EWcB.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/EjKk.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/FuHo.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/HOue.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/I1jH.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/JjsO.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/KQ0B.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/Kkjy.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/KlXd.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/MzfM.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/OdII.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/Oi5Z.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/OiLL.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/QsBy.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/RnaO.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/8gcS.ipynb -> .local/share/code-server/User/History/5681312f/SI2G.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/T1e1.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/UDJd.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/WmNx.ipynb -> .local/share/code-server/User/History/5681312f/VjSN.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/XC5h.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/Y90y.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/dqxE.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/dzxx.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/eKjG.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/ePI0.ipynb
+#	modified:   .local/share/code-server/User/History/5681312f/entries.json
+#	new file:   .local/share/code-server/User/History/5681312f/epxH.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/fXL1.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/fnDG.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/iZRB.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/jJGQ.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/m5YM.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/mzPG.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/0qhb.ipynb -> .local/share/code-server/User/History/5681312f/rt7a.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/sZ6M.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/uMUP.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/vUkm.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/xO64.ipynb
+#	new file:   .local/share/code-server/User/History/5681312f/zPVz.ipynb
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/ms-python.python/Python Language Server.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/remoteexthost.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.git/Git.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	modified:   AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.git/Git.log
+#

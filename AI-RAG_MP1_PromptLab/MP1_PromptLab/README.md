@@ -1,95 +1,142 @@
-# MP1 · Prompt Lab — Compare LLM Strategies on a Task
+# MP1 – Prompt Strategy Comparison
 
-> *Mini Project 1 · Week 5 deliverable · Foundations phase closing.
-> Doable in 3 days. Revision of W1-W5 skills via one integrative build.*
+## Project Overview
 
----
+This project compares four prompting strategies for structured information extraction from job descriptions:
 
-## What this package contains
+1. Zero-shot prompting
+2. Few-shot prompting
+3. Structured / Role-Based prompting
+4. Chain-of-Thought (CoT) prompting
 
-### For learners
+The objective is to evaluate their impact on extraction accuracy, output consistency, API cost and latency.
 
-| File | Purpose |
-|---|---|
-| `learner/MP1_Brief.md` | Project brief — what to build, in what shape, what to submit |
-| `learner/MP1_Starter_Template.ipynb` | Notebook skeleton with TODOs |
-| `learner/MP1_FAQ.md` | Anticipated questions + answers |
-| `data/job_snippets.jsonl` | 10 job postings (the task input) |
-| `data/golden_set.jsonl` | Reference extractions for scoring |
-| `requirements.txt` | Python dependencies |
+## Project Structure
 
-### For instructors / graders
-
-| File | Purpose |
-|---|---|
-| `instructor/MP1_Rubric.md` | Scoring rubric (1-4 scale, four dimensions) |
-| `instructor/MP1_Solution_Document.md` | Reference solution walk-through + expected numbers + what to look for |
-| `instructor/MP1_Reference_Solution.ipynb` | Complete working solution notebook |
-| `instructor/MP1_Reference_Solution.py` | Same as runnable script (for CI spot-checks) |
-| `instructor/MP1_Sample_Submission.md` | What a strong learner's writeup looks like |
-
----
-
-## At a glance
-
-- **Project:** Compare 4 prompting strategies (zero-shot, few-shot, structured, chain-of-thought) on a structured extraction task.
-- **Task:** Extract `company`, `role`, and `years_experience_required` from a job posting snippet.
-- **Inputs:** 10 job snippets (provided)
-- **Golden set:** 10 reference extractions (provided)
-- **Effort:** ~5-8 hours over 3 days
-- **Spend:** ~$0.05 to $0.20 on OpenAI API calls
-- **Submission:** Notebook + 1-page writeup
-
----
-
-## Where this fits in the curriculum
-
-MP1 sits at the **closing of Phase 1 (Foundations)** — the same week as M1 / DR #1.
-
-It's deliberately small. The point isn't to test new skills; it's to give learners one integrative build that touches everything they learned in W1-W5:
-
-| W1-W5 skill | How MP1 exercises it |
-|---|---|
-| W1 — System prompt leverage | The 4 strategies *are* 4 different prompting choices |
-| W2 — Async batch pipeline | Run 10 inputs × 4 strategies = 40 calls in parallel |
-| W3 — Clean code structure | Single notebook with logical section breaks |
-| W4 — Cost + latency tracking | Each strategy reports cost/latency for comparison |
-| W5 — Golden set + LLM judge | The scoring step uses the W5 judge pattern |
-
-No new concepts. No new tools. Just revision via integration.
-
----
-
-## How to grade
-
-Open `instructor/MP1_Solution_Document.md` first — it walks through what a strong submission looks like, with expected numbers and common mistakes to watch for.
-
-Then use `instructor/MP1_Rubric.md` for the actual scoring. Four dimensions (Completion · Correctness · Reflection · Code Quality), each 1-4. Generous rubric — effort and clarity over perfection.
-
----
-
-## Where this lives in the cohort's repo
-
-```
-capstone-repo/
-├── (W1-W5 lab work)
-├── mp1/
-│   ├── mp1_prompt_lab.ipynb       # or .py
-│   ├── data/                       # symlink or copy of provided data
-│   └── mp1_writeup.md              # the 1-page reflection
-└── docs/
-    └── adr/0002-prompting-strategy.md   # optional ADR if they want one
+```text
+MP1_PromptLab/
+├── data/
+│   ├── job_snippets.jsonl
+│   └── golden_set.jsonl
+├── learner/
+│   ├── MP1_FAQ.md
+│   └── MP1_Starter_Template.ipynb
+├── results/
+│   ├── judged_results.csv
+│   └── strategy_comparison.csv
+├── src/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── cost_tracker.py
+│   ├── data_loader.py
+│   ├── evaluation.py
+│   ├── llm_client.py
+│   ├── llm_judge.py
+│   ├── prompts.py
+│   ├── runner.py
+│   └── schemas.py
+├── mp1_writeup.md
+├── requirements.txt
+└── README.md
 ```
 
----
+The main experiment notebook, `mp1_prompt_lab_clean.ipynb`, is maintained in the workspace root.
 
-## Constraints (locked by the curriculum)
+## Technology Stack
 
-- **Vocareum-compatible** — runs in the cohort lab environment
-- **OpenAI API only** — no Anthropic, no local models in MP1
-- **Default model: gpt-4o-mini** — `gpt-4o` used only for the LLM-as-judge step
-- **British spelling** throughout cohort-facing docs
+- Python
+- OpenAI API
+- AsyncOpenAI for asynchronous API requests
+- asyncio for concurrency control
+- Pydantic for structured output validation
+- Pandas for result analysis and reporting
+- JSONL for input and reference datasets
 
----
+## Experimental Configuration
 
-*Six mini projects total across the 30-week programme. MP1 sits here, in W5.*
+| Parameter | Value |
+|---|---|
+| Extraction model | `gpt-4o-mini` |
+| Judge model | `gpt-4o` |
+| Temperature | 0.0 |
+| Input snippets | 10 |
+| Prompting strategies | 4 |
+| Extraction requests | 40 |
+| Judge evaluations | 40 |
+| Maximum concurrency | 5 |
+
+## Setup Instructions
+
+### 1. Create and activate a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Linux / macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Configure the OpenAI API key
+
+Set `OPENAI_API_KEY` as an environment variable in your execution environment.
+
+Windows PowerShell:
+
+```powershell
+$env:OPENAI_API_KEY="your-api-key"
+```
+
+Linux / macOS:
+
+```bash
+export OPENAI_API_KEY="your-api-key"
+```
+
+Do not commit API keys or other credentials to Git.
+
+## Running the Experiment
+
+Open `mp1_prompt_lab_clean.ipynb` from the workspace root and execute the notebook cells in order.
+
+The notebook loads and validates the datasets, executes the four prompting strategies, evaluates the extractions against the golden set, and runs the independent LLM judge.
+
+**Note:** The full extraction and judge cells make API calls and incur usage costs. Existing saved outputs can be inspected without rerunning these cells.
+
+## Evaluation Metrics
+
+- **Accuracy:** Number of correctly extracted fields, from 0 to 3.
+- **Parse success rate:** Percentage of valid, schema-compliant responses.
+- **Judge score:** Independent quality assessment from 1 to 25.
+- **API cost:** Estimated using input and output token usage.
+- **P50 latency:** Median extraction request latency.
+
+## Results
+
+The experiment produced 40 extraction results and 40 successful judge evaluations.
+
+CoT achieved the highest average extraction accuracy (2.9/3) and judge score (24.9/25) in this dataset. Structured prompting achieved the lowest p50 latency, while Zero-shot prompting had the lowest extraction cost.
+
+Detailed results are available in the `results/` directory.
+
+## Deliverables
+
+- `mp1_prompt_lab_clean.ipynb` – experiment notebook
+- `src/` – reusable Python modules
+- `results/judged_results.csv` – detailed extraction and judge results
+- `results/strategy_comparison.csv` – strategy-wise comparison
+- `mp1_writeup.md` – experiment findings and reflection
