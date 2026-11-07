@@ -1,0 +1,467 @@
+2026-11-07 07:40:04.081 [info] [main] Log level: Info
+2026-11-07 07:40:04.081 [info] [main] Validating found git in: "git"
+2026-11-07 07:40:04.084 [info] [main] Using git "2.25.1" from "git"
+2026-11-07 07:40:04.087 [info] [Model][doInitialScan] Initial repository scan started
+2026-11-07 07:40:04.091 [info] > git rev-parse --show-toplevel [10ms]
+2026-11-07 07:40:04.093 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:04.096 [info] > git rev-parse --show-toplevel [7ms]
+2026-11-07 07:40:04.099 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:04.103 [info] > git rev-parse --show-toplevel [8ms]
+2026-11-07 07:40:04.106 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:04.109 [info] > git rev-parse --show-toplevel [8ms]
+2026-11-07 07:40:04.113 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:04.116 [info] > git rev-parse --show-toplevel [7ms]
+2026-11-07 07:40:04.118 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:04.121 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-11-07 07:40:06.221 [info] > git rev-parse --show-toplevel [7ms]
+2026-11-07 07:40:06.221 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:06.264 [info] > git rev-parse --show-toplevel [8ms]
+2026-11-07 07:40:06.264 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:40:11.340 [info] > git rev-parse --show-toplevel [8ms]
+2026-11-07 07:40:11.341 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-07 07:41:04.654 [info] > git init [556ms]
+2026-11-07 07:41:04.683 [info] > git rev-parse --show-toplevel [11ms]
+2026-11-07 07:41:05.212 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [510ms]
+2026-11-07 07:41:05.501 [info] [Model][openRepository] Opened repository (path): /voc/work
+2026-11-07 07:41:05.501 [info] [Model][openRepository] Opened repository (real path): /voc/work
+2026-11-07 07:41:05.504 [info] [Model][openRepository] Opened repository (kind): repository
+2026-11-07 07:41:05.550 [info] > git config --get --local core.virtualfilesystem [21ms]
+2026-11-07 07:41:05.550 [warning] [Git][config] git config failed: Failed to execute git
+2026-11-07 07:41:05.573 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:05.575 [info] > git config --get commit.template [28ms]
+2026-11-07 07:41:05.589 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [17ms]
+2026-11-07 07:41:05.590 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:05.650 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [20ms]
+2026-11-07 07:41:05.832 [info] > git status -z -uall [220ms]
+2026-11-07 07:41:05.885 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [28ms]
+2026-11-07 07:41:05.885 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:05.890 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-11-07 07:41:05.894 [info] > git config --get commit.template [13ms]
+2026-11-07 07:41:05.912 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:05.926 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:41:05.926 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:05.983 [info] > git status -z -uall [37ms]
+2026-11-07 07:41:05.985 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [19ms]
+2026-11-07 07:41:06.217 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat -n50 --skip=0 --topo-order --decorate=full --stdin [18ms]
+2026-11-07 07:41:06.217 [info] fatal: bad revision 'refs/heads/master'
+2026-11-07 07:41:06.221 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/master'\n"
+}
+2026-11-07 07:41:06.833 [info] > git check-ignore -v -z --stdin [14ms]
+2026-11-07 07:41:07.589 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:07.590 [info] > git config --get commit.template [19ms]
+2026-11-07 07:41:07.602 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:41:07.602 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:07.654 [info] > git status -z -uall [29ms]
+2026-11-07 07:41:07.661 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:41:10.979 [info] > git check-ignore -v -z --stdin [16ms]
+2026-11-07 07:41:12.683 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:12.701 [info] > git config --get commit.template [20ms]
+2026-11-07 07:41:12.712 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:41:12.712 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:12.764 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:41:12.779 [info] > git status -z -uall [47ms]
+2026-11-07 07:41:17.803 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:17.821 [info] > git config --get commit.template [21ms]
+2026-11-07 07:41:17.831 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:41:17.831 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:17.877 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-11-07 07:41:17.888 [info] > git status -z -uall [40ms]
+2026-11-07 07:41:22.948 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:22.949 [info] > git config --get commit.template [30ms]
+2026-11-07 07:41:22.963 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [16ms]
+2026-11-07 07:41:22.963 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:23.048 [info] > git status -z -uall [54ms]
+2026-11-07 07:41:23.051 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [25ms]
+2026-11-07 07:41:28.076 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:41:28.096 [info] > git config --get commit.template [22ms]
+2026-11-07 07:41:28.107 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:41:28.107 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:41:28.177 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [21ms]
+2026-11-07 07:41:28.189 [info] > git status -z -uall [57ms]
+2026-11-07 07:42:40.175 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:42:40.202 [info] > git config --get commit.template [28ms]
+2026-11-07 07:42:40.216 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2026-11-07 07:42:40.216 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:42:40.278 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-11-07 07:42:40.355 [info] > git status -z -uall [112ms]
+2026-11-07 07:42:45.382 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:42:45.401 [info] > git config --get commit.template [21ms]
+2026-11-07 07:42:45.410 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:42:45.410 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:42:45.456 [info] > git status -z -uall [25ms]
+2026-11-07 07:42:45.464 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:42:50.486 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:42:50.504 [info] > git config --get commit.template [19ms]
+2026-11-07 07:42:50.513 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:42:50.513 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:42:50.558 [info] > git status -z -uall [26ms]
+2026-11-07 07:42:50.563 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:42:55.603 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:42:55.604 [info] > git config --get commit.template [20ms]
+2026-11-07 07:42:55.612 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:42:55.612 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:42:55.661 [info] > git status -z -uall [30ms]
+2026-11-07 07:42:55.665 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-11-07 07:43:00.685 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:00.703 [info] > git config --get commit.template [19ms]
+2026-11-07 07:43:00.714 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:43:00.714 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:00.763 [info] > git status -z -uall [28ms]
+2026-11-07 07:43:00.767 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:43:05.810 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:05.810 [info] > git config --get commit.template [20ms]
+2026-11-07 07:43:05.821 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:43:05.821 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:05.871 [info] > git status -z -uall [31ms]
+2026-11-07 07:43:05.876 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:43:10.914 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:10.915 [info] > git config --get commit.template [18ms]
+2026-11-07 07:43:10.925 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:43:10.925 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:10.972 [info] > git status -z -uall [28ms]
+2026-11-07 07:43:10.976 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:43:15.995 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:16.016 [info] > git config --get commit.template [22ms]
+2026-11-07 07:43:16.024 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:43:16.024 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:16.081 [info] > git status -z -uall [38ms]
+2026-11-07 07:43:16.081 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [20ms]
+2026-11-07 07:43:21.108 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:21.125 [info] > git config --get commit.template [19ms]
+2026-11-07 07:43:21.136 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:43:21.136 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:21.184 [info] > git status -z -uall [27ms]
+2026-11-07 07:43:21.189 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:43:26.229 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:26.231 [info] > git config --get commit.template [22ms]
+2026-11-07 07:43:26.243 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:43:26.243 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:26.289 [info] > git status -z -uall [26ms]
+2026-11-07 07:43:26.295 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:43:33.363 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:33.367 [info] > git config --get commit.template [50ms]
+2026-11-07 07:43:33.377 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:43:33.377 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:33.426 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:43:33.459 [info] > git status -z -uall [62ms]
+2026-11-07 07:43:38.495 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:43:38.497 [info] > git config --get commit.template [18ms]
+2026-11-07 07:43:38.507 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:43:38.507 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:43:38.552 [info] > git status -z -uall [26ms]
+2026-11-07 07:43:38.557 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:44:04.870 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:44:04.873 [info] > git config --get commit.template [20ms]
+2026-11-07 07:44:04.883 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:44:04.883 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:04.942 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [22ms]
+2026-11-07 07:44:04.969 [info] > git status -z -uall [67ms]
+2026-11-07 07:44:12.528 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:44:12.544 [info] > git config --get commit.template [18ms]
+2026-11-07 07:44:12.555 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:44:12.555 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:12.603 [info] > git status -z -uall [28ms]
+2026-11-07 07:44:12.607 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:44:13.690 [info] > git check-ignore -v -z --stdin [11ms]
+2026-11-07 07:44:17.652 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:44:17.653 [info] > git config --get commit.template [23ms]
+2026-11-07 07:44:17.663 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:44:17.663 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:17.710 [info] > git status -z -uall [28ms]
+2026-11-07 07:44:17.715 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:44:22.756 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-07 07:44:22.758 [info] > git config --get commit.template [20ms]
+2026-11-07 07:44:22.767 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:44:22.767 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:22.816 [info] > git status -z -uall [28ms]
+2026-11-07 07:44:22.824 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-11-07 07:44:24.678 [info] > git remote add master https://github.com/kayaniv105105/Week5_mini_project_vinayak.git [75ms]
+2026-11-07 07:44:24.717 [info] > git config --get commit.template [20ms]
+2026-11-07 07:44:24.726 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:44:24.726 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:24.774 [info] > git status -z -uall [28ms]
+2026-11-07 07:44:24.781 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:44:31.046 [info] > git fetch master [6245ms]
+2026-11-07 07:44:31.086 [info] > git config --get commit.template [22ms]
+2026-11-07 07:44:31.092 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:44:31.092 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:31.141 [info] > git status -z -uall [26ms]
+2026-11-07 07:44:31.146 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-11-07 07:44:31.190 [info] > git config --get commit.template [23ms]
+2026-11-07 07:44:31.199 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:44:31.199 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:31.254 [info] > git status -z -uall [34ms]
+2026-11-07 07:44:31.255 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:44:36.304 [info] > git config --get commit.template [23ms]
+2026-11-07 07:44:36.325 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [23ms]
+2026-11-07 07:44:36.326 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:36.401 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-11-07 07:44:36.427 [info] > git status -z -uall [69ms]
+2026-11-07 07:44:38.868 [info] > git fetch [31ms]
+2026-11-07 07:44:38.907 [info] > git config --get commit.template [20ms]
+2026-11-07 07:44:38.919 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:44:38.919 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:38.966 [info] > git status -z -uall [27ms]
+2026-11-07 07:44:38.970 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:44:41.469 [info] > git config --get commit.template [21ms]
+2026-11-07 07:44:41.481 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-11-07 07:44:41.481 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:41.528 [info] > git status -z -uall [27ms]
+2026-11-07 07:44:41.534 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-11-07 07:44:57.502 [info] > git config --get commit.template [26ms]
+2026-11-07 07:44:57.510 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:44:57.510 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:57.559 [info] > git status -z -uall [31ms]
+2026-11-07 07:44:57.560 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:44:59.387 [info] > git push [13ms]
+2026-11-07 07:44:59.387 [info] fatal: No configured push destination.
+Either specify the URL from the command-line or configure a remote repository using
+
+    git remote add <name> <url>
+
+and then push using the remote name
+
+    git push <name>
+2026-11-07 07:44:59.430 [info] > git config --get commit.template [22ms]
+2026-11-07 07:44:59.441 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:44:59.441 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:44:59.489 [info] > git status -z -uall [29ms]
+2026-11-07 07:44:59.493 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:45:02.609 [info] > git config --get commit.template [21ms]
+2026-11-07 07:45:02.618 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:45:02.619 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:02.668 [info] > git status -z -uall [27ms]
+2026-11-07 07:45:02.677 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:45:07.718 [info] > git config --get commit.template [20ms]
+2026-11-07 07:45:07.729 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:45:07.730 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:07.790 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-11-07 07:45:07.831 [info] > git status -z -uall [76ms]
+2026-11-07 07:45:19.304 [info] > git config --get commit.template [19ms]
+2026-11-07 07:45:19.315 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:45:19.315 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:19.411 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [57ms]
+2026-11-07 07:45:19.415 [info] > git status -z -uall [80ms]
+2026-11-07 07:45:24.464 [info] > git config --get commit.template [26ms]
+2026-11-07 07:45:24.478 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [17ms]
+2026-11-07 07:45:24.479 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:24.542 [info] > git status -z -uall [39ms]
+2026-11-07 07:45:24.543 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-11-07 07:45:29.586 [info] > git config --get commit.template [18ms]
+2026-11-07 07:45:29.596 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:45:29.596 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:29.643 [info] > git status -z -uall [28ms]
+2026-11-07 07:45:29.648 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-11-07 07:45:36.206 [info] > git config --get commit.template [22ms]
+2026-11-07 07:45:36.215 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:45:36.215 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:36.266 [info] > git status -z -uall [30ms]
+2026-11-07 07:45:36.273 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:45:41.319 [info] > git config --get commit.template [22ms]
+2026-11-07 07:45:41.330 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-11-07 07:45:41.330 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:41.387 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-11-07 07:45:41.418 [info] > git status -z -uall [64ms]
+2026-11-07 07:45:46.465 [info] > git config --get commit.template [21ms]
+2026-11-07 07:45:46.476 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-11-07 07:45:46.476 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:46.522 [info] > git status -z -uall [25ms]
+2026-11-07 07:45:46.528 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:45:51.569 [info] > git config --get commit.template [20ms]
+2026-11-07 07:45:51.577 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2026-11-07 07:45:51.578 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:51.632 [info] > git status -z -uall [33ms]
+2026-11-07 07:45:51.638 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:45:56.676 [info] > git config --get commit.template [19ms]
+2026-11-07 07:45:56.686 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:45:56.686 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:45:56.732 [info] > git status -z -uall [25ms]
+2026-11-07 07:45:56.738 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:46:01.781 [info] > git config --get commit.template [22ms]
+2026-11-07 07:46:01.792 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:46:01.793 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:01.842 [info] > git status -z -uall [28ms]
+2026-11-07 07:46:01.848 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-11-07 07:46:06.893 [info] > git config --get commit.template [22ms]
+2026-11-07 07:46:06.902 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:46:06.902 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:06.951 [info] > git status -z -uall [28ms]
+2026-11-07 07:46:06.957 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-11-07 07:46:12.000 [info] > git config --get commit.template [22ms]
+2026-11-07 07:46:12.014 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2026-11-07 07:46:12.014 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:12.065 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:46:12.096 [info] > git status -z -uall [62ms]
+2026-11-07 07:46:17.134 [info] > git config --get commit.template [18ms]
+2026-11-07 07:46:17.145 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:46:17.145 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:17.191 [info] > git status -z -uall [27ms]
+2026-11-07 07:46:17.196 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:46:22.236 [info] > git config --get commit.template [19ms]
+2026-11-07 07:46:22.246 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:46:22.246 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:22.310 [info] > git status -z -uall [40ms]
+2026-11-07 07:46:22.310 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-11-07 07:46:28.923 [info] > git config --get commit.template [20ms]
+2026-11-07 07:46:28.932 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:46:28.933 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:28.985 [info] > git status -z -uall [31ms]
+2026-11-07 07:46:28.991 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-11-07 07:46:34.042 [info] > git config --get commit.template [25ms]
+2026-11-07 07:46:34.052 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:46:34.052 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:34.105 [info] > git status -z -uall [29ms]
+2026-11-07 07:46:34.114 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-11-07 07:46:39.152 [info] > git config --get commit.template [20ms]
+2026-11-07 07:46:39.161 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:46:39.161 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:39.207 [info] > git status -z -uall [26ms]
+2026-11-07 07:46:39.212 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:46:43.417 [info] > git push [11ms]
+2026-11-07 07:46:43.418 [info] fatal: The current branch master has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin master
+2026-11-07 07:46:43.462 [info] > git config --get commit.template [21ms]
+2026-11-07 07:46:43.470 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:46:43.470 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:43.521 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:46:43.547 [info] > git status -z -uall [56ms]
+2026-11-07 07:46:44.253 [info] > git config --get commit.template [20ms]
+2026-11-07 07:46:44.262 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:46:44.262 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:44.316 [info] > git status -z -uall [29ms]
+2026-11-07 07:46:44.322 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:46:49.328 [info] > git push -u master master [44ms]
+2026-11-07 07:46:49.328 [info] error: src refspec master does not match any
+error: failed to push some refs to 'https://github.com/kayaniv105105/Week5_mini_project_vinayak.git'
+2026-11-07 07:46:49.375 [info] > git config --get commit.template [22ms]
+2026-11-07 07:46:49.383 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:46:49.383 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:49.429 [info] > git status -z -uall [26ms]
+2026-11-07 07:46:49.435 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:46:49.477 [info] > git config --get commit.template [19ms]
+2026-11-07 07:46:49.487 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-11-07 07:46:49.487 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:49.533 [info] > git status -z -uall [27ms]
+2026-11-07 07:46:49.543 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2026-11-07 07:46:54.591 [info] > git config --get commit.template [25ms]
+2026-11-07 07:46:54.598 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2026-11-07 07:46:54.598 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:54.639 [info] > git status -z -uall [20ms]
+2026-11-07 07:46:54.647 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2026-11-07 07:46:56.837 [info] > git push [8ms]
+2026-11-07 07:46:56.837 [info] fatal: The current branch master has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin master
+2026-11-07 07:46:56.879 [info] > git config --get commit.template [21ms]
+2026-11-07 07:46:56.885 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-11-07 07:46:56.885 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:56.929 [info] > git status -z -uall [25ms]
+2026-11-07 07:46:56.934 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-11-07 07:46:59.685 [info] > git config --get commit.template [18ms]
+2026-11-07 07:46:59.692 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [8ms]
+2026-11-07 07:46:59.693 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:46:59.737 [info] > git status -z -uall [23ms]
+2026-11-07 07:46:59.743 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-11-07 07:47:01.451 [info] > git push -u origin master [45ms]
+2026-11-07 07:47:01.451 [info] error: src refspec master does not match any
+error: failed to push some refs to 'https://github.com/kayaniv105105/Week5_mini_project_vinayak.git'
+2026-11-07 07:47:01.501 [info] > git config --get commit.template [25ms]
+2026-11-07 07:47:01.509 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:47:01.509 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:01.553 [info] > git status -z -uall [21ms]
+2026-11-07 07:47:01.560 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-11-07 07:47:04.792 [info] > git config --get commit.template [26ms]
+2026-11-07 07:47:04.795 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-11-07 07:47:04.795 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:04.843 [info] > git status -z -uall [26ms]
+2026-11-07 07:47:04.853 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-11-07 07:47:09.901 [info] > git config --get commit.template [24ms]
+2026-11-07 07:47:09.907 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [8ms]
+2026-11-07 07:47:09.907 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:09.963 [info] > git status -z -uall [34ms]
+2026-11-07 07:47:09.967 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-11-07 07:47:17.049 [info] > git config --get commit.template [22ms]
+2026-11-07 07:47:17.058 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:47:17.059 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:17.109 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-11-07 07:47:17.137 [info] > git status -z -uall [58ms]
+2026-11-07 07:47:23.013 [info] > git config --get commit.template [19ms]
+2026-11-07 07:47:23.018 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-11-07 07:47:23.019 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:23.064 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2026-11-07 07:47:23.069 [info] > git status -z -uall [31ms]
+2026-11-07 07:47:28.111 [info] > git config --get commit.template [19ms]
+2026-11-07 07:47:28.117 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-11-07 07:47:28.117 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:28.159 [info] > git status -z -uall [22ms]
+2026-11-07 07:47:28.165 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-11-07 07:47:32.267 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) refs/heads [8ms]
+2026-11-07 07:47:33.210 [info] > git config --get commit.template [22ms]
+2026-11-07 07:47:33.215 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [8ms]
+2026-11-07 07:47:33.215 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:33.259 [info] > git status -z -uall [23ms]
+2026-11-07 07:47:33.266 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-11-07 07:47:35.176 [info] > git checkout -q -b main --no-track HEAD [11ms]
+2026-11-07 07:47:35.177 [info] fatal: 'HEAD' is not a commit and a branch 'main' cannot be created from it
+2026-11-07 07:47:35.239 [info] > git config --get commit.template [30ms]
+2026-11-07 07:47:35.245 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-07 07:47:35.246 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:35.298 [info] > git status -z -uall [27ms]
+2026-11-07 07:47:35.306 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:47:38.306 [info] > git config --get commit.template [21ms]
+2026-11-07 07:47:38.313 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2026-11-07 07:47:38.313 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:38.365 [info] > git status -z -uall [25ms]
+2026-11-07 07:47:38.374 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2026-11-07 07:47:39.413 [info] > git fetch [420ms]
+2026-11-07 07:47:39.413 [info] Missing or invalid credentials.
+Skip silent fetch commands
+Missing or invalid credentials.
+Skip silent fetch commands
+remote: Repository not found.
+fatal: Authentication failed for 'https://github.com/kayaniv105105/Week5_mini_project_vinayak.git/'
+2026-11-07 07:47:39.455 [info] > git config --get commit.template [20ms]
+2026-11-07 07:47:39.464 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [10ms]
+2026-11-07 07:47:39.464 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:39.506 [info] > git status -z -uall [21ms]
+2026-11-07 07:47:39.513 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-11-07 07:47:43.417 [info] > git config --get commit.template [21ms]
+2026-11-07 07:47:43.422 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [6ms]
+2026-11-07 07:47:43.423 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:43.467 [info] > git status -z -uall [24ms]
+2026-11-07 07:47:43.472 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-11-07 07:47:48.513 [info] > git config --get commit.template [21ms]
+2026-11-07 07:47:48.519 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [8ms]
+2026-11-07 07:47:48.520 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:48.565 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-11-07 07:47:48.592 [info] > git status -z -uall [53ms]
+2026-11-07 07:47:53.635 [info] > git config --get commit.template [20ms]
+2026-11-07 07:47:53.640 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-11-07 07:47:53.640 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:53.682 [info] > git status -z -uall [21ms]
+2026-11-07 07:47:53.688 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2026-11-07 07:47:58.732 [info] > git config --get commit.template [21ms]
+2026-11-07 07:47:58.737 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [8ms]
+2026-11-07 07:47:58.737 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:47:58.781 [info] > git status -z -uall [24ms]
+2026-11-07 07:47:58.787 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-11-07 07:48:03.838 [info] > git config --get commit.template [26ms]
+2026-11-07 07:48:03.841 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [8ms]
+2026-11-07 07:48:03.842 [warning] [Git][getBranch] No such branch: master
+2026-11-07 07:48:03.890 [info] > git status -z -uall [26ms]
+2026-11-07 07:48:03.897 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
