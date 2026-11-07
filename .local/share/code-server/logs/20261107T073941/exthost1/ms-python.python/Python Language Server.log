@@ -1,0 +1,195 @@
+2026-11-07 08:54:10.610 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "2"
+
+2026-11-07 08:54:13.828 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "5"
+
+2026-11-07 08:55:17.024 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "39"
+
+2026-11-07 08:55:17.026 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "40"
+
+2026-11-07 09:01:04.233 [info] [Error - 9:01:04 AM] Server process exited with signal SIGTERM.
+2026-11-07 09:04:10.249 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "2"
+
+2026-11-07 09:04:55.768 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "3"
+
+2026-11-07 09:08:13.276 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "24"
+
+2026-11-07 09:08:13.435 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "25"
+
+2026-11-07 09:08:13.447 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "26"
+
+2026-11-07 09:08:13.447 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "27"
+
+2026-11-07 09:11:47.136 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "76"
+
+2026-11-07 09:11:47.139 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "77"
+
+2026-11-07 09:11:47.142 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "78"
+
+2026-11-07 09:11:47.272 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "79"
+
+2026-11-07 09:11:47.324 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "80"
+
+2026-11-07 09:11:57.018 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "92"
+
+2026-11-07 09:11:57.045 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "94"
+
+2026-11-07 09:13:23.209 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "126"
+
+2026-11-07 09:16:36.407 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "177"
+
+2026-11-07 09:16:36.577 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 178 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/config.py'), range=17:54-17:66, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 693, in code_action
+    extract_variable_refactoring = jedi_script.extract_variable(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 628, in extract_variable
+    return extract_variable(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 19, in extract_variable
+    nodes = _find_nodes(module_node, pos, until_pos)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 87, in _find_nodes
+    nodes = _remove_unwanted_expression_nodes(parent_node, pos, until_pos)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 198, in _remove_unwanted_expression_nodes
+    nodes[0:1] = _remove_unwanted_expression_nodes(nodes[0], pos, until_pos)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 196, in _remove_unwanted_expression_nodes
+    nodes = nodes[start_index:end_index + 1]
+UnboundLocalError: local variable 'start_index' referenced before assignment
+
+2026-11-07 09:16:36.579 [info] [Error - 9:16:36 AM] Request textDocument/codeAction failed.
+2026-11-07 09:16:36.580 [info]   Message: UnboundLocalError: local variable 'start_index' referenced before assignment
+  Code: -32603 
+[object Object]
+2026-11-07 09:16:37.351 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 179 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/config.py'), range=17:54-17:70, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 693, in code_action
+    extract_variable_refactoring = jedi_script.extract_variable(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 628, in extract_variable
+    return extract_variable(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 19, in extract_variable
+    nodes = _find_nodes(module_node, pos, until_pos)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 87, in _find_nodes
+    nodes = _remove_unwanted_expression_nodes(parent_node, pos, until_pos)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 198, in _remove_unwanted_expression_nodes
+    nodes[0:1] = _remove_unwanted_expression_nodes(nodes[0], pos, until_pos)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 196, in _remove_unwanted_expression_nodes
+    nodes = nodes[start_index:end_index + 1]
+UnboundLocalError: local variable 'start_index' referenced before assignment
+
+2026-11-07 09:16:37.352 [info] [Error - 9:16:37 AM] Request textDocument/codeAction failed.
+2026-11-07 09:16:37.355 [info]   Message: UnboundLocalError: local variable 'start_index' referenced before assignment
+  Code: -32603 
+[object Object]
+2026-11-07 09:29:18.087 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "307"
+
+2026-11-07 09:29:18.106 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "308"
+
+2026-11-07 09:29:18.129 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "311"
+
+2026-11-07 09:29:53.770 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "316"
+
+2026-11-07 09:29:53.771 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "315"
+
+2026-11-07 09:30:34.642 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 320 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X16sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=12:26, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (26) is not in a valid range (0-0) for line 83 ('\n').
+
+2026-11-07 09:30:34.644 [info] [Error - 9:30:34 AM] Request textDocument/hover failed.
+2026-11-07 09:30:34.646 [info]   Message: ValueError: `column` parameter (26) is not in a valid range (0-0) for line 83 ('\n').
+  Code: -32603 
+[object Object]
+2026-11-07 09:32:09.088 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 322 textDocument/definition DefinitionParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X31sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=39:26, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 417, in definition
+    names = jedi_script.goto(
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (26) is not in a valid range (0-10) for line 158 ('    print(\n').
+
+2026-11-07 09:32:09.089 [info] [Error - 9:32:09 AM] Request textDocument/definition failed.
+2026-11-07 09:32:09.092 [info]   Message: ValueError: `column` parameter (26) is not in a valid range (0-10) for line 158 ('    print(\n').
+  Code: -32603 
+[object Object]
+2026-11-07 09:33:43.191 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 325 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X31sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=39:17, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (17) is not in a valid range (0-10) for line 158 ('    print(\n').
+
+2026-11-07 09:33:43.192 [info] [Error - 9:33:43 AM] Request textDocument/hover failed.
+2026-11-07 09:33:43.196 [info]   Message: ValueError: `column` parameter (17) is not in a valid range (0-10) for line 158 ('    print(\n').
+  Code: -32603 
+[object Object]
+2026-11-07 09:37:30.198 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 329 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X36sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=11:7, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (7) is not in a valid range (0-1) for line 191 (')\n').
+
+2026-11-07 09:37:30.199 [info] [Error - 9:37:30 AM] Request textDocument/hover failed.
+2026-11-07 09:37:30.203 [info]   Message: ValueError: `column` parameter (7) is not in a valid range (0-1) for line 191 (')\n').
+  Code: -32603 
+[object Object]
+2026-11-07 09:37:30.519 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 330 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-2-3.us-west-2.vocareum.com/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb#X36sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=11:5, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (5) is not in a valid range (0-1) for line 191 (')\n').
+
+2026-11-07 09:37:30.520 [info] [Error - 9:37:30 AM] Request textDocument/hover failed.
+2026-11-07 09:37:30.523 [info]   Message: ValueError: `column` parameter (5) is not in a valid range (0-1) for line 191 (')\n').
+  Code: -32603 
+[object Object]

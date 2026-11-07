@@ -1,0 +1,66 @@
+first commit
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   .bashrc
+#	new file:   .cache/Microsoft/DeveloperTools/deviceid
+#	new file:   .claude/ide/59414.lock
+#	new file:   .config/code-server/config.yaml
+#	new file:   .dbclient/cache/meta.json
+#	new file:   .gitconfig
+#	new file:   .local/share/code-server/CachedProfilesData/__default__profile__/extensions.builtin.cache
+#	new file:   .local/share/code-server/CachedProfilesData/__default__profile__/extensions.user.cache
+#	new file:   .local/share/code-server/User/History/2fa6f9b9/TZry.json
+#	new file:   .local/share/code-server/User/History/2fa6f9b9/entries.json
+#	new file:   .local/share/code-server/User/History/2fa6f9b9/geOR.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/defaults/__default__profile__-configurationDefaultsOverrides/configuration.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/-4acc27d7/configuration.json
+#	new file:   .local/share/code-server/User/chatLanguageModels.json
+#	new file:   .local/share/code-server/User/customBuiltinExtensionsCache.json
+#	new file:   .local/share/code-server/User/settings.json
+#	new file:   .local/share/code-server/User/systemExtensionsCache.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-3b5bc0a0/meta.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-3b5bc0a0/vscode.lock
+#	new file:   .local/share/code-server/coder-logs/code-server-stderr.log
+#	new file:   .local/share/code-server/coder-logs/code-server-stdout.log
+#	new file:   .local/share/code-server/coder.json
+#	new file:   .local/share/code-server/extensions/extensions.json
+#	new file:   .local/share/code-server/heartbeat
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/Anthropic.claude-code/Claude VSCode.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1794037206468.txt
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/output_logging_20261107T074001/1-REST.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/output_logging_20261107T074001/2-Database Client.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/output_logging_20261107T074001/3-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/output_logging_20261107T074001/4-Office.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261107T073941/mcpGateway.log
+#	new file:   .local/share/code-server/logs/20261107T073941/ptyhost.log
+#	new file:   .local/share/code-server/logs/20261107T073941/remoteTelemetry.log
+#	new file:   .local/share/code-server/logs/20261107T073941/remoteagent.log
+#	new file:   .local/share/code-server/machineid
+#	new file:   .local/share/code-server/serve-web-key-half
+#	new file:   .voc/.voc
+#	new file:   .voc/.voc_api.json
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/README.md
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/data/golden_set.jsonl
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/learner/MP1_FAQ.md
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/learner/MP1_Starter_Template.ipynb
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt
+#	new file:   Week 5_Graded Mini Project Documents.zip
+#	new file:   Week 5_Graded Mini Project.docx
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.git/Git.log
+#

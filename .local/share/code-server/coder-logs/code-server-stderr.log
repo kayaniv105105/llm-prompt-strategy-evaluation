@@ -2,3 +2,4 @@
 (Use `node --trace-deprecation ...` to show where the warning was created)
 File not found: /usr/local/lib/code-server-4.126.0/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
 File not found: /usr/local/lib/code-server-4.126.0/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /usr/local/lib/code-server-4.126.0/lib/vscode/node_modules/vscode-regexp-languagedetection/dist/index.js

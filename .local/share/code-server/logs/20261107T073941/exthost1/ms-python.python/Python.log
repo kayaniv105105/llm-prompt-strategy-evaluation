@@ -1,0 +1,187 @@
+2026-11-07 08:34:12.037 [info] Telemetry level is off
+2026-11-07 08:34:12.037 [info] Experiments are disabled, only manually opted experiments are active.
+2026-11-07 08:34:12.041 [warning] Dir "/voc/work/.pixi/envs" is not watchable (directory does not exist)
+2026-11-07 08:34:13.626 [info] Starting Environment refresh
+2026-11-07 08:34:13.626 [info] Searching for interpreters in posix paths locator
+2026-11-07 08:34:13.636 [info] Searching for pyenv environments
+2026-11-07 08:34:13.636 [info] Searching for conda environments
+2026-11-07 08:34:13.640 [info] Searching for global virtual environments
+2026-11-07 08:34:13.643 [info] Searching for custom virtual environments
+2026-11-07 08:34:13.646 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-11-07 08:34:13.652 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-11-07 08:34:13.656 [info] pyenv is not installed
+2026-11-07 08:34:13.657 [info] Finished searching for pyenv environments: 25 milliseconds
+2026-11-07 08:34:13.661 [info] Finished searching for custom virtual envs: 29 milliseconds
+2026-11-07 08:34:13.687 [info] > conda info --json
+2026-11-07 08:34:13.706 [info] > hatch env show --json
+2026-11-07 08:34:13.706 [info] cwd: .
+2026-11-07 08:34:13.728 [info] > pyenv which python
+2026-11-07 08:34:13.728 [info] cwd: .
+2026-11-07 08:34:13.732 [info] Finished searching for global virtual envs: 101 milliseconds
+2026-11-07 08:34:13.741 [info] Found: /bin/python --> /bin/python3.10
+2026-11-07 08:34:13.744 [info] Found: /bin/python3 --> /bin/python3.10
+2026-11-07 08:34:13.744 [info] Found: /bin/python3.10 --> /bin/python3.10
+2026-11-07 08:34:13.748 [info] Found: /bin/python3.8 --> /bin/python3.8
+2026-11-07 08:34:13.771 [info] Found: /usr/bin/python --> /usr/bin/python3.10
+2026-11-07 08:34:13.771 [info] Found: /usr/bin/python3 --> /usr/bin/python3.10
+2026-11-07 08:34:13.774 [info] Found: /usr/bin/python3.10 --> /usr/bin/python3.10
+2026-11-07 08:34:13.779 [info] Found: /usr/bin/python3.8 --> /usr/bin/python3.8
+2026-11-07 08:34:13.827 [info] > /bin/python -I /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/interpreterInfo.py
+2026-11-07 08:34:13.856 [info] > /bin/python3.8 -I /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/interpreterInfo.py
+2026-11-07 08:34:13.867 [info] Finished searching for interpreters in posix paths locator: 244 milliseconds
+2026-11-07 08:34:13.875 [info] Environments refresh paths discovered (event): 253 milliseconds
+2026-11-07 08:34:13.875 [info] Environments refresh paths discovered: 253 milliseconds
+2026-11-07 08:34:13.913 [info] > /usr/bin/python -I /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/interpreterInfo.py
+2026-11-07 08:34:13.982 [info] > /usr/bin/python3.8 -I /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/interpreterInfo.py
+2026-11-07 08:34:14.026 [info] Environments refresh finished (event): 404 milliseconds
+2026-11-07 08:34:14.034 [info] Environment refresh took 413 milliseconds
+2026-11-07 08:34:14.057 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.10.14 (main, Apr  6 2024, 18:45:05) [GCC 9.4.0]',
+  version: {
+    raw: '3.10.14',
+    major: 3,
+    minor: 10,
+    patch: 14,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.10.14 64-bit',
+  detailedDisplayName: 'Python 3.10.14 64-bit',
+  type: undefined
+} /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/installed_check.py /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt
+2026-11-07 08:34:14.057 [info] > /bin/python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/installed_check.py ./AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt
+2026-11-07 08:34:14.062 [info] Python interpreter path: /bin/python
+2026-11-07 08:34:15.708 [info] Starting Jedi language server for work.
+2026-11-07 08:56:48.824 [info] Selected workspace /voc/work for creating virtual environment.
+2026-11-07 08:56:51.992 [info] Selected interpreter /bin/python for creating virtual environment.
+2026-11-07 08:56:57.511 [info] Running Env creation script:  [
+  '/bin/python',
+  '/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/create_venv.py',
+  '--git-ignore',
+  '--requirements',
+  '/voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt'
+]
+2026-11-07 08:56:57.511 [info] > /bin/python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/create_venv.py --git-ignore --requirements ./AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt
+2026-11-07 08:56:57.514 [info] cwd: .
+2026-11-07 08:56:57.597 [info] Running: /bin/python -m venv --without-pip .venv
+2026-11-07 08:56:57.830 [info] CREATED_VENV:/voc/work/.venv/bin/python
+2026-11-07 08:56:57.831 [info] Creating:
+2026-11-07 08:56:57.833 [info] /voc/work/.venv/.gitignore
+2026-11-07 08:56:57.841 [info] CREATE_VENV.DOWNLOADING_PIP
+2026-11-07 08:56:58.079 [info] CREATE_VENV.INSTALLING_PIP
+2026-11-07 08:56:58.079 [info] Running: /voc/work/.venv/bin/python /voc/work/.venv/pip.pyz install pip
+2026-11-07 08:56:59.286 [info] > ./.venv/bin/python -I /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/interpreterInfo.py
+2026-11-07 08:56:59.286 [info] Environments refresh paths discovered: 40 milliseconds
+2026-11-07 08:56:59.336 [info] Environments refresh finished (event): 89 milliseconds
+2026-11-07 08:57:00.942 [info] Collecting pip
+2026-11-07 08:57:00.980 [info]   Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+2026-11-07 08:57:01.084 [info] Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+2026-11-07 08:57:01.292 [info]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 9.9 MB/s  0:00:00
+2026-11-07 08:57:01.292 [info] 
+2026-11-07 08:57:01.495 [info] Installing collected packages: pip
+2026-11-07 08:57:20.002 [info] Successfully installed pip-26.3
+2026-11-07 08:57:20.055 [info] VENV_INSTALLING_REQUIREMENTS: ['/voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt']
+2026-11-07 08:57:20.056 [info] VENV_INSTALLING_REQUIREMENTS: /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt
+Running: /voc/work/.venv/bin/python -m pip install -r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt
+2026-11-07 08:57:22.138 [info] Collecting openai>=1.30.0 (from -r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:22.178 [info]   Downloading openai-3.46.0-py3-none-any.whl.metadata (45 kB)
+2026-11-07 08:57:22.401 [info] Collecting httpx>=0.27.0 (from -r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 2))
+2026-11-07 08:57:22.413 [info]   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+2026-11-07 08:57:22.740 [info] Collecting pandas>=2.0.0 (from -r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 3))
+2026-11-07 08:57:22.752 [info]   Downloading pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (91 kB)
+2026-11-07 08:57:22.996 [info] Collecting tabulate>=0.9.0 (from -r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 4))
+2026-11-07 08:57:23.007 [info]   Downloading tabulate-0.10.0-py3-none-any.whl.metadata (40 kB)
+2026-11-07 08:57:23.208 [info] Collecting anyio<5,>=4.10.0 (from openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:23.221 [info]   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+2026-11-07 08:57:23.400 [info] Collecting httpx2<3,>=2.12.0 (from openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:23.412 [info]   Downloading httpx2-2.14.0-py3-none-any.whl.metadata (10 kB)
+2026-11-07 08:57:23.722 [info] Collecting jiter<1,>=0.16.0 (from openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:23.735 [info]   Downloading jiter-0.18.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.2 kB)
+2026-11-07 08:57:24.038 [info] Collecting pydantic!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3,>=1.10.13 (from openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:24.051 [info]   Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+2026-11-07 08:57:24.269 [info] Collecting sniffio (from openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:24.294 [info]   Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+2026-11-07 08:57:24.481 [info] Collecting typing-extensions<5,>=4.14 (from openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:24.492 [info]   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-11-07 08:57:24.672 [info] Collecting exceptiongroup>=1.0.2 (from anyio<5,>=4.10.0->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:24.685 [info]   Downloading exceptiongroup-1.3.1-py3-none-any.whl.metadata (6.7 kB)
+2026-11-07 08:57:24.885 [info] Collecting idna>=2.8 (from anyio<5,>=4.10.0->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:24.897 [info]   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-11-07 08:57:25.068 [info] Collecting httpcore2==2.14.0 (from httpx2<3,>=2.12.0->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:25.081 [info]   Downloading httpcore2-2.14.0-py3-none-any.whl.metadata (27 kB)
+2026-11-07 08:57:25.264 [info] Collecting truststore>=0.10 (from httpx2<3,>=2.12.0->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:25.276 [info]   Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+2026-11-07 08:57:25.468 [info] Collecting h11>=0.16 (from httpcore2==2.14.0->httpx2<3,>=2.12.0->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:25.480 [info]   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+2026-11-07 08:57:25.664 [info] Collecting annotated-types>=0.6.0 (from pydantic!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3,>=1.10.13->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:25.676 [info]   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-11-07 08:57:26.638 [info] Collecting pydantic-core==2.50.4 (from pydantic!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3,>=1.10.13->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:26.650 [info]   Downloading pydantic_core-2.50.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-11-07 08:57:26.840 [info] Collecting typing-inspection>=0.4.4 (from pydantic!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3,>=1.10.13->openai>=1.30.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 1))
+2026-11-07 08:57:26.853 [info]   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-11-07 08:57:27.043 [info] Collecting certifi (from httpx>=0.27.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 2))
+2026-11-07 08:57:27.055 [info]   Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+2026-11-07 08:57:27.241 [info] Collecting httpcore==1.* (from httpx>=0.27.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 2))
+2026-11-07 08:57:27.253 [info]   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+2026-11-07 08:57:27.671 [info] Collecting numpy>=1.22.4 (from pandas>=2.0.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 3))
+2026-11-07 08:57:27.683 [info]   Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+2026-11-07 08:57:27.862 [info] Collecting python-dateutil>=2.8.2 (from pandas>=2.0.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 3))
+2026-11-07 08:57:27.873 [info]   Downloading python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)
+2026-11-07 08:57:28.083 [info] Collecting pytz>=2020.1 (from pandas>=2.0.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 3))
+2026-11-07 08:57:28.095 [info]   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+2026-11-07 08:57:28.278 [info] Collecting tzdata>=2022.7 (from pandas>=2.0.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 3))
+2026-11-07 08:57:28.290 [info]   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-11-07 08:57:28.458 [info] Collecting six>=1.6 (from python-dateutil>=2.8.2->pandas>=2.0.0->-r /voc/work/AI-RAG_MP1_PromptLab/MP1_PromptLab/requirements.txt (line 3))
+2026-11-07 08:57:28.469 [info]   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+2026-11-07 08:57:28.558 [info] Downloading openai-3.46.0-py3-none-any.whl (2.4 MB)
+2026-11-07 08:57:28.707 [info]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 15.7 MB/s  0:00:00
+2026-11-07 08:57:28.707 [info] 
+2026-11-07 08:57:28.719 [info] Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+2026-11-07 08:57:28.821 [info] Downloading httpx2-2.14.0-py3-none-any.whl (96 kB)
+2026-11-07 08:57:28.911 [info] Downloading httpcore2-2.14.0-py3-none-any.whl (84 kB)
+2026-11-07 08:57:29.023 [info] Downloading jiter-0.18.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (337 kB)
+2026-11-07 08:57:29.149 [info] Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+2026-11-07 08:57:29.277 [info] Downloading pydantic_core-2.50.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-11-07 08:57:29.421 [info]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 14.6 MB/s  0:00:00
+2026-11-07 08:57:29.421 [info] 
+2026-11-07 08:57:29.434 [info] Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-11-07 08:57:29.531 [info] Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+2026-11-07 08:57:29.629 [info] Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+2026-11-07 08:57:29.746 [info] Downloading pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.8 MB)
+2026-11-07 08:57:29.966 [info]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 58.0 MB/s  0:00:00
+2026-11-07 08:57:29.966 [info] 
+2026-11-07 08:57:29.978 [info] Downloading tabulate-0.10.0-py3-none-any.whl (39 kB)
+2026-11-07 08:57:30.076 [info] Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-11-07 08:57:30.170 [info] Downloading exceptiongroup-1.3.1-py3-none-any.whl (16 kB)
+2026-11-07 08:57:30.276 [info] Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+2026-11-07 08:57:30.380 [info] Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-11-07 08:57:30.497 [info] Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+2026-11-07 08:57:30.788 [info]    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 57.5 MB/s  0:00:00
+2026-11-07 08:57:30.788 [info] 
+2026-11-07 08:57:30.800 [info] Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+2026-11-07 08:57:30.908 [info] Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+2026-11-07 08:57:31.029 [info] Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+2026-11-07 08:57:31.113 [info] Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+2026-11-07 08:57:31.215 [info] Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-11-07 08:57:31.313 [info] Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-11-07 08:57:31.426 [info] Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+2026-11-07 08:57:31.544 [info] Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+2026-11-07 08:57:31.930 [info] Installing collected packages: pytz, tzdata, typing-extensions, truststore, tabulate, sniffio, six, numpy, jiter, idna, h11, certifi, annotated-types, typing-inspection, python-dateutil, pydantic-core, httpcore2, httpcore, exceptiongroup, pydantic, pandas, anyio, httpx2, httpx, openai
+2026-11-07 09:01:03.462 [info] 
+2026-11-07 09:01:03.542 [info] Successfully installed annotated-types-0.8.0 anyio-4.16.0 certifi-2026.10.23 exceptiongroup-1.3.1 h11-0.16.0 httpcore-1.0.9 httpcore2-2.14.0 httpx-0.28.1 httpx2-2.14.0 idna-3.20 jiter-0.18.0 numpy-2.2.6 openai-3.46.0 pandas-2.3.3 pydantic-2.14.3 pydantic-core-2.50.4 python-dateutil-3.0.0 pytz-2026.6 six-1.17.0 sniffio-1.3.1 tabulate-0.10.0 truststore-0.10.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6
+2026-11-07 09:01:03.658 [info] CREATE_VENV.PIP_INSTALLED_REQUIREMENTS
+2026-11-07 09:01:04.185 [info] Active interpreter [/voc/work]:  /voc/work/.venv/bin/python
+2026-11-07 09:01:04.187 [info] Python interpreter path: ./.venv/bin/python
+2026-11-07 09:01:04.540 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-07 09:01:04.541 [info] shell: bash
+2026-11-07 09:01:04.866 [info] Starting Jedi language server for work.
+2026-11-07 09:03:59.974 [info] Active interpreter [/voc/work/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb]:  /voc/work/.venv/bin/python
+2026-11-07 09:12:21.001 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-07 09:12:21.002 [info] shell: bash

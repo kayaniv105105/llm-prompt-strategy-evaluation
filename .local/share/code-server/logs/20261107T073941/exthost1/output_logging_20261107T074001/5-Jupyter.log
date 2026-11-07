@@ -1,0 +1,258 @@
+code-server (1.126.0, vocproxy-2-3.us-west-2.vocareum.com, server-distro)
+Jupyter Extension Version: 2025.9.1.
+Python Extension Version: 2026.4.0.
+Python Environment Extension not installed.
+Pylance Extension not installed.
+Platform: linux (x64).
+Home = /voc/work
+Temp Storage folder ~/.local/share/code-server/User/globalStorage/ms-toolsai.jupyter/version-2025.9.1
+Workspace folder /voc/work
+08:53:53.597 [info] Telemetry level is off
+08:53:53.597 [info] Experiments are disabled, only manually opted experiments are active.
+09:01:03.674 [info] Check & install missing Kernel dependencies for ~/.venv/bin/python, ui.disabled=false for resource '~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb'
+09:01:04.606 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+09:01:04.660 [info] Process Execution: ~/.venv/bin/python -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+09:01:04.686 [info] Process Execution: ~/.venv/bin/python -m pip list
+09:01:05.164 [info] Process Execution: ~/.venv/bin/python -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+09:01:05.209 [info] Process Execution: ~/.venv/bin/python -m pip install -U ipykernel
+09:03:58.253 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+09:03:59.089 [info] Process Execution: ~/.venv/bin/python -m pip list
+09:03:59.622 [info] Starting Kernel (Python Path: ~/.venv/bin/python, Venv, 3.10.14) for '~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb' (disableUI=true)
+09:03:59.660 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:03:59.751 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v39ac398bcfd64eec5d801be04c657434b77286615.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+09:04:04.191 [info] Kernel successfully started
+09:04:04.212 [info] Process Execution: ~/.venv/bin/python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/pythonFiles/printJupyterDataDir.py
+09:08:13.289 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:08:13.291 [error] Error in waiting for cell to complete [Error: Canceled future for execute_request message before replies were done
+	at Ms.dispose (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/node_modules/@jupyterlab/services/lib/kernel/default/index.js:17:43404)
+	at n.<anonymous> (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:301:2925)
+	at mp.value (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:673:134704)
+	at E._deliver (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E._deliverQueue (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3333)
+	at E.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3667)
+	at mp.value (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:562:110757)
+	at E._deliver (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at Gg.acceptDocumentsAndEditorsDelta (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:542:14417)
+	at Gg.$acceptDocumentsAndEditorsDelta (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:542:12906)
+	at i._doInvokeHandler (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:435:111397)
+	at i._invokeHandler (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:435:111145)
+	at i._receiveRequest (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:435:109927)
+	at i._receiveOneMessage (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:435:108765)
+	at mp.value (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:435:106840)
+	at E._deliver (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ds.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:8505)
+	at mp.value (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:852:9989)
+	at E._deliver (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ds.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:8505)
+	at Ic._receiveMessage (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:13405)
+	at mp.value (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:10710)
+	at E._deliver (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at YI.acceptChunk (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:6305)
+	at mp.value (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:5438)
+	at E._deliver (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at hD._processReadQueue (file:///usr/local/lib/code-server-4.126.0/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:433:25533)]
+09:08:13.293 [warn] Cell completed with errors {
+  message: 'Canceled future for execute_request message before replies were done'
+}
+09:08:14.776 [warn] Unhandled message found: execute_reply
+09:08:21.307 [warn] Cell completed with errors [Iu [Error]: Dataset file not found: ~/AI-RAG_MP1_PromptLab/data/job_snippets.jsonl
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'FileNotFoundError',
+  evalue: 'Dataset file not found: ~/AI-RAG_MP1_PromptLab/data/job_snippets.jsonl',
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mFileNotFoundError\x1B[0m                         Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[3], line 6\x1B[0m\n' +
+      '\x1B[1;32m      3\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mdata_loader\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m load_datasets\n' +
+      '\x1B[1;32m      5\x1B[0m \x1B[38;5;66;03m# Load and validate datasets\x1B[39;00m\n' +
+      '\x1B[0;32m----> 6\x1B[0m snippets, golden \x1B[38;5;241m=\x1B[39m \x1B[43mload_datasets\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m      8\x1B[0m \x1B[38;5;66;03m# Display dataset information\x1B[39;00m\n' +
+      '\x1B[1;32m      9\x1B[0m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset loading completed successfully!\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/src/data_loader.py:178\x1B[0m, in \x1B[0;36mload_datasets\x1B[0;34m()\x1B[0m\n' +
+      '\x1B[1;32m    169\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21mload_datasets\x1B[39m() \x1B[38;5;241m-\x1B[39m\x1B[38;5;241m>\x1B[39m \x1B[38;5;28mtuple\x1B[39m[\x1B[38;5;28mlist\x1B[39m[\x1B[38;5;28mdict\x1B[39m], \x1B[38;5;28mdict\x1B[39m]:\n' +
+      '\x1B[1;32m    170\x1B[0m \x1B[38;5;250m    \x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m    171\x1B[0m \x1B[38;5;124;03m    Load both datasets, validate them and match their IDs.\x1B[39;00m\n' +
+      '\x1B[1;32m    172\x1B[0m \n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m    175\x1B[0m \x1B[38;5;124;03m        golden: Dictionary of expected records keyed by ID.\x1B[39;00m\n' +
+      '\x1B[1;32m    176\x1B[0m \x1B[38;5;124;03m    """\x1B[39;00m\n' +
+      '\x1B[0;32m--> 178\x1B[0m     snippets \x1B[38;5;241m=\x1B[39m \x1B[43mload_jsonl\x1B[49m\x1B[43m(\x1B[49m\x1B[43mJOB_SNIPPETS_FILE\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    180\x1B[0m     golden_records \x1B[38;5;241m=\x1B[39m load_jsonl(GOLDEN_SET_FILE)\n' +
+      '\x1B[1;32m    182\x1B[0m     validate_snippets(snippets)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/src/data_loader.py:30\x1B[0m, in \x1B[0;36mload_jsonl\x1B[0;34m(file_path)\x1B[0m\n' +
+      '\x1B[1;32m     23\x1B[0m \x1B[38;5;250m\x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     24\x1B[0m \x1B[38;5;124;03mRead a JSONL file and return a list of dictionaries.\x1B[39;00m\n' +
+      '\x1B[1;32m     25\x1B[0m \n' +
+      '\x1B[1;32m     26\x1B[0m \x1B[38;5;124;03mEach line in a JSONL file represents one JSON object.\x1B[39;00m\n' +
+      '\x1B[1;32m     27\x1B[0m \x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     29\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mexists():\n' +
+      '\x1B[0;32m---> 30\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mFileNotFoundError\x1B[39;00m(\n' +
+      '\x1B[1;32m     31\x1B[0m         \x1B[38;5;124mf\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset file not found: \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mfile_path\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;124m"\x1B[39m\n' +
+      '\x1B[1;32m     32\x1B[0m     )\n' +
+      '\x1B[1;32m     34\x1B[0m records \x1B[38;5;241m=\x1B[39m []\n' +
+      '\x1B[1;32m     36\x1B[0m \x1B[38;5;28;01mwith\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mopen(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mr\x1B[39m\x1B[38;5;124m"\x1B[39m, encoding\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mutf-8\x1B[39m\x1B[38;5;124m"\x1B[39m) \x1B[38;5;28;01mas\x1B[39;00m file:\n',
+    '\x1B[0;31mFileNotFoundError\x1B[0m: Dataset file not found: ~/AI-RAG_MP1_PromptLab/data/job_snippets.jsonl'
+  ]
+}
+09:09:37.676 [warn] Cell completed with errors [Iu [Error]: Dataset file not found: ~/AI-RAG_MP1_PromptLab/data/job_snippets.jsonl
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'FileNotFoundError',
+  evalue: 'Dataset file not found: ~/AI-RAG_MP1_PromptLab/data/job_snippets.jsonl',
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mFileNotFoundError\x1B[0m                         Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[5], line 6\x1B[0m\n' +
+      '\x1B[1;32m      3\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mdata_loader\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m load_datasets\n' +
+      '\x1B[1;32m      5\x1B[0m \x1B[38;5;66;03m# Load and validate datasets\x1B[39;00m\n' +
+      '\x1B[0;32m----> 6\x1B[0m snippets, golden \x1B[38;5;241m=\x1B[39m \x1B[43mload_datasets\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m      8\x1B[0m \x1B[38;5;66;03m# Display dataset information\x1B[39;00m\n' +
+      '\x1B[1;32m      9\x1B[0m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset loading completed successfully!\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/src/data_loader.py:178\x1B[0m, in \x1B[0;36mload_datasets\x1B[0;34m()\x1B[0m\n' +
+      '\x1B[1;32m    169\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21mload_datasets\x1B[39m() \x1B[38;5;241m-\x1B[39m\x1B[38;5;241m>\x1B[39m \x1B[38;5;28mtuple\x1B[39m[\x1B[38;5;28mlist\x1B[39m[\x1B[38;5;28mdict\x1B[39m], \x1B[38;5;28mdict\x1B[39m]:\n' +
+      '\x1B[1;32m    170\x1B[0m \x1B[38;5;250m    \x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m    171\x1B[0m \x1B[38;5;124;03m    Load both datasets, validate them and match their IDs.\x1B[39;00m\n' +
+      '\x1B[1;32m    172\x1B[0m \n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m    175\x1B[0m \x1B[38;5;124;03m        golden: Dictionary of expected records keyed by ID.\x1B[39;00m\n' +
+      '\x1B[1;32m    176\x1B[0m \x1B[38;5;124;03m    """\x1B[39;00m\n' +
+      '\x1B[0;32m--> 178\x1B[0m     snippets \x1B[38;5;241m=\x1B[39m \x1B[43mload_jsonl\x1B[49m\x1B[43m(\x1B[49m\x1B[43mJOB_SNIPPETS_FILE\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    180\x1B[0m     golden_records \x1B[38;5;241m=\x1B[39m load_jsonl(GOLDEN_SET_FILE)\n' +
+      '\x1B[1;32m    182\x1B[0m     validate_snippets(snippets)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/src/data_loader.py:30\x1B[0m, in \x1B[0;36mload_jsonl\x1B[0;34m(file_path)\x1B[0m\n' +
+      '\x1B[1;32m     23\x1B[0m \x1B[38;5;250m\x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     24\x1B[0m \x1B[38;5;124;03mRead a JSONL file and return a list of dictionaries.\x1B[39;00m\n' +
+      '\x1B[1;32m     25\x1B[0m \n' +
+      '\x1B[1;32m     26\x1B[0m \x1B[38;5;124;03mEach line in a JSONL file represents one JSON object.\x1B[39;00m\n' +
+      '\x1B[1;32m     27\x1B[0m \x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     29\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mexists():\n' +
+      '\x1B[0;32m---> 30\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mFileNotFoundError\x1B[39;00m(\n' +
+      '\x1B[1;32m     31\x1B[0m         \x1B[38;5;124mf\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset file not found: \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mfile_path\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;124m"\x1B[39m\n' +
+      '\x1B[1;32m     32\x1B[0m     )\n' +
+      '\x1B[1;32m     34\x1B[0m records \x1B[38;5;241m=\x1B[39m []\n' +
+      '\x1B[1;32m     36\x1B[0m \x1B[38;5;28;01mwith\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mopen(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mr\x1B[39m\x1B[38;5;124m"\x1B[39m, encoding\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mutf-8\x1B[39m\x1B[38;5;124m"\x1B[39m) \x1B[38;5;28;01mas\x1B[39;00m file:\n',
+    '\x1B[0;31mFileNotFoundError\x1B[0m: Dataset file not found: ~/AI-RAG_MP1_PromptLab/data/job_snippets.jsonl'
+  ]
+}
+09:12:20.179 [info] Restart requested ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:12:21.059 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:12:21.084 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v33fe89261e9e15416190c34e2759465d9c17bf5e5.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+09:12:24.102 [info] Restarted 5a9e0f69-2a85-4498-8362-82f69eadfa05
+09:14:20.355 [info] Restart requested ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:14:20.410 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:14:20.498 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3fc8c28de8ffbce09a934362789dd8bf1e7dbce0d.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+09:14:24.839 [info] Restarted 5a9e0f69-2a85-4498-8362-82f69eadfa05
+09:14:31.817 [warn] Cell completed with errors [Iu [Error]: No module named 'src'
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'ModuleNotFoundError',
+  evalue: "No module named 'src'",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mModuleNotFoundError\x1B[0m                       Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[1], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mconfig\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m (\n' +
+      '\x1B[1;32m      2\x1B[0m     PROJECT_ROOT,\n' +
+      '\x1B[1;32m      3\x1B[0m     DATA_DIR,\n' +
+      '\x1B[1;32m      4\x1B[0m     RESULTS_DIR,\n' +
+      '\x1B[1;32m      5\x1B[0m     MODEL_NAME,\n' +
+      '\x1B[1;32m      6\x1B[0m     JUDGE_MODEL,\n' +
+      '\x1B[1;32m      7\x1B[0m     TEMPERATURE,\n' +
+      '\x1B[1;32m      8\x1B[0m     MAX_CONCURRENCY,\n' +
+      '\x1B[1;32m      9\x1B[0m     validate_environment\n' +
+      '\x1B[1;32m     10\x1B[0m )\n' +
+      '\x1B[1;32m     12\x1B[0m \x1B[38;5;66;03m# Validate existing OpenAI environment\x1B[39;00m\n' +
+      '\x1B[1;32m     13\x1B[0m validate_environment()\n',
+    "\x1B[0;31mModuleNotFoundError\x1B[0m: No module named 'src'"
+  ]
+}
+09:16:15.241 [info] Disposing request as the cell (-1) was deleted ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:16:17.120 [warn] Cell completed with errors [Iu [Error]: Dataset file not found: ~/AI-RAG_MP1_PromptLab/MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'FileNotFoundError',
+  evalue: 'Dataset file not found: ~/AI-RAG_MP1_PromptLab/MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl',
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mFileNotFoundError\x1B[0m                         Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[4], line 6\x1B[0m\n' +
+      '\x1B[1;32m      3\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mdata_loader\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m load_datasets\n' +
+      '\x1B[1;32m      5\x1B[0m \x1B[38;5;66;03m# Load and validate datasets\x1B[39;00m\n' +
+      '\x1B[0;32m----> 6\x1B[0m snippets, golden \x1B[38;5;241m=\x1B[39m \x1B[43mload_datasets\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m      8\x1B[0m \x1B[38;5;66;03m# Display dataset information\x1B[39;00m\n' +
+      '\x1B[1;32m      9\x1B[0m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset loading completed successfully!\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/data_loader.py:178\x1B[0m, in \x1B[0;36mload_datasets\x1B[0;34m()\x1B[0m\n' +
+      '\x1B[1;32m    169\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21mload_datasets\x1B[39m() \x1B[38;5;241m-\x1B[39m\x1B[38;5;241m>\x1B[39m \x1B[38;5;28mtuple\x1B[39m[\x1B[38;5;28mlist\x1B[39m[\x1B[38;5;28mdict\x1B[39m], \x1B[38;5;28mdict\x1B[39m]:\n' +
+      '\x1B[1;32m    170\x1B[0m \x1B[38;5;250m    \x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m    171\x1B[0m \x1B[38;5;124;03m    Load both datasets, validate them and match their IDs.\x1B[39;00m\n' +
+      '\x1B[1;32m    172\x1B[0m \n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m    175\x1B[0m \x1B[38;5;124;03m        golden: Dictionary of expected records keyed by ID.\x1B[39;00m\n' +
+      '\x1B[1;32m    176\x1B[0m \x1B[38;5;124;03m    """\x1B[39;00m\n' +
+      '\x1B[0;32m--> 178\x1B[0m     snippets \x1B[38;5;241m=\x1B[39m \x1B[43mload_jsonl\x1B[49m\x1B[43m(\x1B[49m\x1B[43mJOB_SNIPPETS_FILE\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    180\x1B[0m     golden_records \x1B[38;5;241m=\x1B[39m load_jsonl(GOLDEN_SET_FILE)\n' +
+      '\x1B[1;32m    182\x1B[0m     validate_snippets(snippets)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/data_loader.py:30\x1B[0m, in \x1B[0;36mload_jsonl\x1B[0;34m(file_path)\x1B[0m\n' +
+      '\x1B[1;32m     23\x1B[0m \x1B[38;5;250m\x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     24\x1B[0m \x1B[38;5;124;03mRead a JSONL file and return a list of dictionaries.\x1B[39;00m\n' +
+      '\x1B[1;32m     25\x1B[0m \n' +
+      '\x1B[1;32m     26\x1B[0m \x1B[38;5;124;03mEach line in a JSONL file represents one JSON object.\x1B[39;00m\n' +
+      '\x1B[1;32m     27\x1B[0m \x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     29\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mexists():\n' +
+      '\x1B[0;32m---> 30\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mFileNotFoundError\x1B[39;00m(\n' +
+      '\x1B[1;32m     31\x1B[0m         \x1B[38;5;124mf\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset file not found: \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mfile_path\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;124m"\x1B[39m\n' +
+      '\x1B[1;32m     32\x1B[0m     )\n' +
+      '\x1B[1;32m     34\x1B[0m records \x1B[38;5;241m=\x1B[39m []\n' +
+      '\x1B[1;32m     36\x1B[0m \x1B[38;5;28;01mwith\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mopen(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mr\x1B[39m\x1B[38;5;124m"\x1B[39m, encoding\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mutf-8\x1B[39m\x1B[38;5;124m"\x1B[39m) \x1B[38;5;28;01mas\x1B[39;00m file:\n',
+    '\x1B[0;31mFileNotFoundError\x1B[0m: Dataset file not found: ~/AI-RAG_MP1_PromptLab/MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl'
+  ]
+}
+09:16:55.236 [warn] Cell completed with errors [Iu [Error]: Dataset file not found: ~/AI-RAG_MP1_PromptLab/MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl
+	at n.execute (/usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-toolsai.jupyter-2025.9.1/dist/extension.node.js:302:4958)] {
+  ename: 'FileNotFoundError',
+  evalue: 'Dataset file not found: ~/AI-RAG_MP1_PromptLab/MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl',
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mFileNotFoundError\x1B[0m                         Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[6], line 6\x1B[0m\n' +
+      '\x1B[1;32m      3\x1B[0m \x1B[38;5;28;01mfrom\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21;01msrc\x1B[39;00m\x1B[38;5;21;01m.\x1B[39;00m\x1B[38;5;21;01mdata_loader\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;28;01mimport\x1B[39;00m load_datasets\n' +
+      '\x1B[1;32m      5\x1B[0m \x1B[38;5;66;03m# Load and validate datasets\x1B[39;00m\n' +
+      '\x1B[0;32m----> 6\x1B[0m snippets, golden \x1B[38;5;241m=\x1B[39m \x1B[43mload_datasets\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m      8\x1B[0m \x1B[38;5;66;03m# Display dataset information\x1B[39;00m\n' +
+      '\x1B[1;32m      9\x1B[0m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset loading completed successfully!\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/data_loader.py:178\x1B[0m, in \x1B[0;36mload_datasets\x1B[0;34m()\x1B[0m\n' +
+      '\x1B[1;32m    169\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m\x1B[38;5;250m \x1B[39m\x1B[38;5;21mload_datasets\x1B[39m() \x1B[38;5;241m-\x1B[39m\x1B[38;5;241m>\x1B[39m \x1B[38;5;28mtuple\x1B[39m[\x1B[38;5;28mlist\x1B[39m[\x1B[38;5;28mdict\x1B[39m], \x1B[38;5;28mdict\x1B[39m]:\n' +
+      '\x1B[1;32m    170\x1B[0m \x1B[38;5;250m    \x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m    171\x1B[0m \x1B[38;5;124;03m    Load both datasets, validate them and match their IDs.\x1B[39;00m\n' +
+      '\x1B[1;32m    172\x1B[0m \n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m    175\x1B[0m \x1B[38;5;124;03m        golden: Dictionary of expected records keyed by ID.\x1B[39;00m\n' +
+      '\x1B[1;32m    176\x1B[0m \x1B[38;5;124;03m    """\x1B[39;00m\n' +
+      '\x1B[0;32m--> 178\x1B[0m     snippets \x1B[38;5;241m=\x1B[39m \x1B[43mload_jsonl\x1B[49m\x1B[43m(\x1B[49m\x1B[43mJOB_SNIPPETS_FILE\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    180\x1B[0m     golden_records \x1B[38;5;241m=\x1B[39m load_jsonl(GOLDEN_SET_FILE)\n' +
+      '\x1B[1;32m    182\x1B[0m     validate_snippets(snippets)\n',
+    'File \x1B[0;32m~/AI-RAG_MP1_PromptLab/MP1_PromptLab/src/data_loader.py:30\x1B[0m, in \x1B[0;36mload_jsonl\x1B[0;34m(file_path)\x1B[0m\n' +
+      '\x1B[1;32m     23\x1B[0m \x1B[38;5;250m\x1B[39m\x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     24\x1B[0m \x1B[38;5;124;03mRead a JSONL file and return a list of dictionaries.\x1B[39;00m\n' +
+      '\x1B[1;32m     25\x1B[0m \n' +
+      '\x1B[1;32m     26\x1B[0m \x1B[38;5;124;03mEach line in a JSONL file represents one JSON object.\x1B[39;00m\n' +
+      '\x1B[1;32m     27\x1B[0m \x1B[38;5;124;03m"""\x1B[39;00m\n' +
+      '\x1B[1;32m     29\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mexists():\n' +
+      '\x1B[0;32m---> 30\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mFileNotFoundError\x1B[39;00m(\n' +
+      '\x1B[1;32m     31\x1B[0m         \x1B[38;5;124mf\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mDataset file not found: \x1B[39m\x1B[38;5;132;01m{\x1B[39;00mfile_path\x1B[38;5;132;01m}\x1B[39;00m\x1B[38;5;124m"\x1B[39m\n' +
+      '\x1B[1;32m     32\x1B[0m     )\n' +
+      '\x1B[1;32m     34\x1B[0m records \x1B[38;5;241m=\x1B[39m []\n' +
+      '\x1B[1;32m     36\x1B[0m \x1B[38;5;28;01mwith\x1B[39;00m file_path\x1B[38;5;241m.\x1B[39mopen(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mr\x1B[39m\x1B[38;5;124m"\x1B[39m, encoding\x1B[38;5;241m=\x1B[39m\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mutf-8\x1B[39m\x1B[38;5;124m"\x1B[39m) \x1B[38;5;28;01mas\x1B[39;00m file:\n',
+    '\x1B[0;31mFileNotFoundError\x1B[0m: Dataset file not found: ~/AI-RAG_MP1_PromptLab/MP1_PromptLab/MP1_PromptLab/data/job_snippets.jsonl'
+  ]
+}
+09:19:13.935 [info] Restart requested ~/AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb
+09:19:13.982 [info] Process Execution: ~/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+09:19:14.053 [info] Process Execution: ~/.venv/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v35986973164b19ed5dceb2d66ba3203a40a0bc47d.json
+    > cwd: ~/AI-RAG_MP1_PromptLab
+09:19:17.881 [info] Restarted 5a9e0f69-2a85-4498-8362-82f69eadfa05
