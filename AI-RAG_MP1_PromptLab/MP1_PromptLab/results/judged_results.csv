@@ -1,321 +1,321 @@
-strategy,snippet_id,raw_response,input_tokens,output_tokens,total_tokens,latency_seconds,model,error,cost_usd,parsed_extraction,parse_success,parse_error,field_matches,accuracy,judge_score,judge_rationale,judge_raw_response,judge_input_tokens,judge_output_tokens,judge_latency_seconds,judge_error
+strategy,snippet_id,raw_response,input_tokens,output_tokens,total_tokens,latency_seconds,model,error,cost_usd,parsed_extraction,parse_success,parse_error,field_matches,accuracy,normalized_field_matches,normalized_accuracy,judge_score,judge_rationale,judge_raw_response,judge_input_tokens,judge_output_tokens,judge_latency_seconds,judge_error
 zero_shot,j01,"{
     ""company"": ""Acme Corp"",
     ""role"": ""Senior Software Engineer"",
     ""years_experience_required"": 5
-}",142,30,172,1.5945,gpt-4o-mini,,3.93e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no discrepancies or missing fields.","{
+}",142,30,172,1.2032,gpt-4o-mini,,3.93e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing fields, resulting in a perfect score.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no discrepancies or missing fields.""
-}",303,54,1.0905,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing fields, resulting in a perfect score.""
+}",303,58,1.2919,
 few_shot,j01,"{
     ""company"": ""Acme Corp"",
     ""role"": ""Senior Software Engineer"",
     ""years_experience_required"": 5
-}",336,30,366,1.4912,gpt-4o-mini,,6.84e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",336,30,366,1.7856,gpt-4o-mini,,6.84e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",303,55,1.1297,
+}",303,55,1.5706,
 structured,j01,"{
     ""company"": ""Acme Corp"",
     ""role"": ""Senior Software Engineer"",
     ""years_experience_required"": 5
-}",226,30,256,1.1827,gpt-4o-mini,,5.19e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",226,30,256,1.2435,gpt-4o-mini,,5.19e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",303,55,1.0691,
+}",303,55,1.258,
 cot,j01,"{
     ""company"": ""Acme Corp"",
     ""role"": ""Senior Software Engineer"",
     ""years_experience_required"": 5
-}",200,30,230,1.5291,gpt-4o-mini,,4.8e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.","{
+}",200,30,230,1.1471,gpt-4o-mini,,4.8e-05,"{'company': 'Acme Corp', 'role': 'Senior Software Engineer', 'years_experience_required': 5}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.""
-}",303,53,0.9889,
+}",303,53,1.164,
 zero_shot,j02,"{
     ""company"": ""Northwind Ltd."",
     ""role"": ""Data Analyst"",
     ""years_experience_required"": 2
-}",142,29,171,1.1364,gpt-4o-mini,,3.87e-05,"{'company': 'Northwind Ltd.', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in 'Northwind Ltd.', which is a negligible difference. Overall, the extraction is complete and consistent with the reference.","{
+}",142,29,171,1.2103,gpt-4o-mini,,3.87e-05,"{'company': 'Northwind Ltd.', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.","{
     ""score"": 24,
-    ""rationale"": ""The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in 'Northwind Ltd.', which is a negligible difference. Overall, the extraction is complete and consistent with the reference.""
-}",301,74,1.2896,
+    ""rationale"": ""The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.""
+}",301,71,1.563,
 few_shot,j02,"{
     ""company"": ""Northwind Ltd."",
     ""role"": ""Data Analyst"",
     ""years_experience_required"": 2
-}",336,29,365,1.2112,gpt-4o-mini,,6.78e-05,"{'company': 'Northwind Ltd.', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.","{
+}",336,29,365,1.2074,gpt-4o-mini,,6.78e-05,"{'company': 'Northwind Ltd.', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in 'Northwind Ltd.', which is a negligible difference. Overall, the extraction is complete and consistent with the reference.","{
     ""score"": 24,
-    ""rationale"": ""The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.""
-}",301,71,1.2737,
+    ""rationale"": ""The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in 'Northwind Ltd.', which is a negligible difference. Overall, the extraction is complete and consistent with the reference.""
+}",301,74,1.2459,
 structured,j02,"{
     ""company"": ""Northwind Ltd."",
     ""role"": ""Data Analyst"",
     ""years_experience_required"": 2
-}",226,29,255,0.8955,gpt-4o-mini,,5.13e-05,"{'company': 'Northwind Ltd.', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.","{
+}",226,29,255,1.174,gpt-4o-mini,,5.13e-05,"{'company': 'Northwind Ltd.', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible formatting difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.","{
     ""score"": 24,
-    ""rationale"": ""The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.""
-}",301,71,1.1549,
+    ""rationale"": ""The model extraction is almost fully correct and consistent with the reference extraction. The only minor discrepancy is the inclusion of a period after 'Ltd' in the company name, which is a negligible formatting difference. All other fields, including the job title and minimum experience requirement, are accurately extracted.""
+}",301,72,1.4633,
 cot,j02,"{
     ""company"": ""Northwind Ltd"",
     ""role"": ""Data Analyst"",
     ""years_experience_required"": 2
-}",200,29,229,1.3239,gpt-4o-mini,,4.74e-05,"{'company': 'Northwind Ltd', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",200,29,229,1.1703,gpt-4o-mini,,4.74e-05,"{'company': 'Northwind Ltd', 'role': 'Data Analyst', 'years_experience_required': 2}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",301,55,0.9363,
+}",301,55,1.1577,
 zero_shot,j03,"{
     ""company"": ""Globex International"",
     ""role"": ""Product Manager - Growth"",
     ""years_experience_required"": 4
-}",147,31,178,0.9902,gpt-4o-mini,,4.065e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and consistent with the reference.","{
+}",147,31,178,1.0448,gpt-4o-mini,,4.065e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and consistent with the reference.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and consistent with the reference.""
-}",310,56,1.1201,
+}",310,56,1.2333,
 few_shot,j03,"{
     ""company"": ""Globex International"",
     ""role"": ""Product Manager - Growth"",
     ""years_experience_required"": 4
-}",341,31,372,1.4922,gpt-4o-mini,,6.975e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and consistent with the reference.","{
+}",341,31,372,1.1221,gpt-4o-mini,,6.975e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete and consistent with the reference.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and consistent with the reference.""
-}",310,56,1.0313,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete and consistent with the reference.""
+}",310,55,1.1569,
 structured,j03,"{
     ""company"": ""Globex International"",
     ""role"": ""Product Manager - Growth"",
     ""years_experience_required"": 4
-}",231,31,262,1.0223,gpt-4o-mini,,5.325e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.","{
+}",231,31,262,1.2071,gpt-4o-mini,,5.325e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.""
-}",310,53,1.0397,
+}",310,53,1.188,
 cot,j03,"{
     ""company"": ""Globex International"",
     ""role"": ""Product Manager - Growth"",
     ""years_experience_required"": 4
-}",205,31,236,1.2299,gpt-4o-mini,,4.935e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.","{
+}",205,31,236,1.0671,gpt-4o-mini,,4.935e-05,"{'company': 'Globex International', 'role': 'Product Manager - Growth', 'years_experience_required': 4}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and all requested fields are complete and correct.""
-}",310,53,1.0356,
+}",310,53,1.6365,
 zero_shot,j04,"{
     ""company"": ""Initech"",
     ""role"": ""Lead DevOps Engineer"",
     ""years_experience_required"": 6
-}",148,30,178,1.2029,gpt-4o-mini,,4.02e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",148,30,178,1.4127,gpt-4o-mini,,4.02e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",309,55,0.9945,
+}",309,55,1.3136,
 few_shot,j04,"{
     ""company"": ""Initech"",
     ""role"": ""Lead DevOps Engineer"",
     ""years_experience_required"": 6
-}",342,30,372,1.273,gpt-4o-mini,,6.93e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",342,30,372,1.136,gpt-4o-mini,,6.93e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",309,58,1.0864,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
+}",309,55,1.3421,
 structured,j04,"{
     ""company"": ""Initech"",
     ""role"": ""Lead DevOps Engineer"",
     ""years_experience_required"": 6
-}",232,30,262,0.95,gpt-4o-mini,,5.28e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",232,30,262,1.3607,gpt-4o-mini,,5.28e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",309,58,1.1331,
+}",309,58,1.266,
 cot,j04,"{
     ""company"": ""Initech"",
     ""role"": ""Lead DevOps Engineer"",
     ""years_experience_required"": 6
-}",206,30,236,1.2833,gpt-4o-mini,,4.89e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no inaccuracies or missing information.","{
+}",206,30,236,1.2338,gpt-4o-mini,,4.89e-05,"{'company': 'Initech', 'role': 'Lead DevOps Engineer', 'years_experience_required': 6}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and consistent with the reference.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no inaccuracies or missing information.""
-}",309,54,1.1384,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and consistent with the reference.""
+}",309,55,1.2601,
 zero_shot,j05,"{
     ""company"": ""Hooli"",
     ""role"": ""Junior Frontend Developer"",
     ""years_experience_required"": 0
-}",145,30,175,1.1058,gpt-4o-mini,,3.975e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",145,30,175,1.0616,gpt-4o-mini,,3.975e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct, complete, and consistent with the reference. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference extraction perfectly.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",306,55,1.0628,
+    ""rationale"": ""The model extraction is fully correct, complete, and consistent with the reference. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference extraction perfectly.""
+}",306,52,1.2622,
 few_shot,j05,"{
     ""company"": ""Hooli"",
     ""role"": ""Junior Frontend Developer"",
     ""years_experience_required"": 0
-}",339,30,369,1.2976,gpt-4o-mini,,6.885e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",339,30,369,1.152,gpt-4o-mini,,6.885e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields present.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",306,55,1.1544,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields present.""
+}",306,55,1.0526,
 structured,j05,"{
     ""company"": ""Hooli"",
     ""role"": ""Junior Frontend Developer"",
     ""years_experience_required"": 0
-}",229,30,259,0.9727,gpt-4o-mini,,5.235e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference, with no inaccuracies present.","{
+}",229,30,259,1.2051,gpt-4o-mini,,5.235e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference, with no inaccuracies present.""
-}",306,60,1.0801,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
+}",306,55,1.2579,
 cot,j05,"{
     ""company"": ""Hooli"",
     ""role"": ""Junior Frontend Developer"",
     ""years_experience_required"": 0
-}",203,30,233,1.1347,gpt-4o-mini,,4.845e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.","{
+}",203,30,233,1.0424,gpt-4o-mini,,4.845e-05,"{'company': 'Hooli', 'role': 'Junior Frontend Developer', 'years_experience_required': 0}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference, with no inaccuracies present.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference.""
-}",306,55,0.9807,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. All requested fields are complete and adhere to the reference, with no inaccuracies present.""
+}",306,60,1.4947,
 zero_shot,j06,"{
     ""company"": ""Pied Piper Inc."",
     ""role"": ""Senior ML Engineer"",
     ""years_experience_required"": 7
-}",148,31,179,1.3102,gpt-4o-mini,,4.08e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",148,31,179,1.2686,gpt-4o-mini,,4.08e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing fields, resulting in a perfect score.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",312,58,1.1558,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing fields, resulting in a perfect score.""
+}",312,58,1.2951,
 few_shot,j06,"{
     ""company"": ""Pied Piper Inc."",
     ""role"": ""Senior ML Engineer"",
     ""years_experience_required"": 7
-}",342,31,373,1.351,gpt-4o-mini,,6.99e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and consistent with the reference. There are no inaccuracies or missing information, resulting in a perfect score.","{
+}",342,31,373,1.2658,gpt-4o-mini,,6.99e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no inaccuracies or missing information.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and consistent with the reference. There are no inaccuracies or missing information, resulting in a perfect score.""
-}",312,63,1.1431,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no inaccuracies or missing information.""
+}",312,54,1.1923,
 structured,j06,"{
     ""company"": ""Pied Piper Inc."",
     ""role"": ""Senior ML Engineer"",
     ""years_experience_required"": 7
-}",232,31,263,0.9806,gpt-4o-mini,,5.34e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",232,31,263,1.1871,gpt-4o-mini,,5.34e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
     ""score"": 25,
     ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",312,58,1.1784,
+}",312,58,1.4197,
 cot,j06,"{
     ""company"": ""Pied Piper Inc."",
     ""role"": ""Senior ML Engineer"",
     ""years_experience_required"": 7
-}",207,31,238,1.2926,gpt-4o-mini,,4.965e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",207,31,238,1.1452,gpt-4o-mini,,4.965e-05,"{'company': 'Pied Piper Inc.', 'role': 'Senior ML Engineer', 'years_experience_required': 7}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and consistent with the reference. There are no inaccuracies or missing information, resulting in a perfect score.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",312,58,1.1668,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and consistent with the reference. There are no inaccuracies or missing information, resulting in a perfect score.""
+}",312,63,1.2666,
 zero_shot,j07,"{
     ""company"": ""Soylent Industries"",
     ""role"": ""Engineering Manager"",
     ""years_experience_required"": 3
-}",146,29,175,1.3109,gpt-4o-mini,,3.93e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.","{
+}",146,29,175,1.2587,gpt-4o-mini,,3.93e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no inaccuracies or missing information.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.""
-}",305,62,1.0986,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted and complete. There are no inaccuracies or missing information.""
+}",305,54,1.3841,
 few_shot,j07,"{
     ""company"": ""Soylent Industries"",
     ""role"": ""Engineering Manager"",
     ""years_experience_required"": 3
-}",340,29,369,1.1777,gpt-4o-mini,,6.84e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.","{
+}",340,29,369,1.574,gpt-4o-mini,,6.84e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.""
-}",305,62,1.0682,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.""
+}",305,62,1.4415,
 structured,j07,"{
     ""company"": ""Soylent Industries"",
     ""role"": ""Engineering Manager"",
     ""years_experience_required"": 3
-}",230,29,259,0.872,gpt-4o-mini,,5.19e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.","{
+}",230,29,259,1.2794,gpt-4o-mini,,5.19e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, resulting in a perfect score.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.""
-}",305,62,0.9706,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, resulting in a perfect score.""
+}",305,58,1.2958,
 cot,j07,"{
     ""company"": ""Soylent Industries"",
     ""role"": ""Engineering Manager"",
     ""years_experience_required"": 3
-}",204,29,233,1.1978,gpt-4o-mini,,4.8e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.","{
+}",204,29,233,1.1704,gpt-4o-mini,,4.8e-05,"{'company': 'Soylent Industries', 'role': 'Engineering Manager', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.""
-}",305,62,1.274,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing information, and it adheres to the requested fields perfectly.""
+}",305,62,1.2777,
 zero_shot,j08,"{
     ""company"": ""Wonka Confectionery Ltd."",
     ""role"": ""Senior UX Researcher"",
     ""years_experience_required"": 5
-}",140,34,174,0.9293,gpt-4o-mini,,4.14e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor discrepancy compared to the reference extraction. The job title and years of experience required are both accurately extracted. The extraction is complete and adheres to the requested fields.","{
+}",140,34,174,0.9876,gpt-4o-mini,,4.14e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost entirely correct. The company name, job title, and years of experience required all match the reference extraction. The only minor discrepancy is the inclusion of a period in the company name ('Ltd.' instead of 'Ltd'), which is a negligible formatting difference. Overall, the extraction is complete and consistent with the reference.","{
     ""score"": 24,
-    ""rationale"": ""The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor discrepancy compared to the reference extraction. The job title and years of experience required are both accurately extracted. The extraction is complete and adheres to the requested fields.""
-}",309,69,1.3525,
+    ""rationale"": ""The model extraction is almost entirely correct. The company name, job title, and years of experience required all match the reference extraction. The only minor discrepancy is the inclusion of a period in the company name ('Ltd.' instead of 'Ltd'), which is a negligible formatting difference. Overall, the extraction is complete and consistent with the reference.""
+}",309,82,1.5338,
 few_shot,j08,"{
     ""company"": ""Wonka Confectionery Ltd."",
     ""role"": ""Senior UX Researcher"",
     ""years_experience_required"": 5
-}",334,34,368,1.3118,gpt-4o-mini,,7.05e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor formatting difference from the reference extraction. The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.","{
+}",334,34,368,1.2886,gpt-4o-mini,,7.05e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in the company name ('Ltd.' instead of 'Ltd'), which is a negligible formatting difference. Overall, the extraction is complete and consistent with the reference.","{
     ""score"": 24,
-    ""rationale"": ""The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor formatting difference from the reference extraction. The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.""
-}",309,69,1.2222,
+    ""rationale"": ""The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in the company name ('Ltd.' instead of 'Ltd'), which is a negligible formatting difference. Overall, the extraction is complete and consistent with the reference.""
+}",309,81,1.3965,
 structured,j08,"{
     ""company"": ""Wonka Confectionery Ltd."",
     ""role"": ""Senior UX Researcher"",
     ""years_experience_required"": 5
-}",224,34,258,0.9172,gpt-4o-mini,,5.4e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost entirely correct. The company name includes a period at the end ('Ltd.'), which is a minor formatting difference from the reference ('Ltd'). The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.","{
+}",224,34,258,1.2598,gpt-4o-mini,,5.4e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in the company name, which is a negligible formatting difference. Overall, the extraction is complete and consistent with the reference.","{
     ""score"": 24,
-    ""rationale"": ""The model extraction is almost entirely correct. The company name includes a period at the end ('Ltd.'), which is a minor formatting difference from the reference ('Ltd'). The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.""
-}",309,73,1.107,
+    ""rationale"": ""The model extraction is almost entirely correct. The company name, job title, and minimum experience requirement all match the reference extraction. The only minor discrepancy is the inclusion of a period in the company name, which is a negligible formatting difference. Overall, the extraction is complete and consistent with the reference.""
+}",309,74,1.4755,
 cot,j08,"{
     ""company"": ""Wonka Confectionery Ltd."",
     ""role"": ""Senior UX Researcher"",
     ""years_experience_required"": 5
-}",198,34,232,1.3362,gpt-4o-mini,,5.01e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,24,"The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor formatting difference from the reference extraction. The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.","{
+}",198,34,232,1.1804,gpt-4o-mini,,5.01e-05,"{'company': 'Wonka Confectionery Ltd.', 'role': 'Senior UX Researcher', 'years_experience_required': 5}",True,,"{'company': False, 'role': True, 'years_experience_required': True}",2,"{'company': True, 'role': True, 'years_experience_required': True}",3,24,"The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor formatting difference from the reference extraction. The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.","{
     ""score"": 24,
     ""rationale"": ""The model extraction is almost entirely correct. The company name includes a period at the end, which is a minor formatting difference from the reference extraction. The job title and years of experience required are both correctly extracted. The extraction is complete and adheres to the requested fields.""
-}",309,69,1.1462,
+}",309,69,1.3587,
 zero_shot,j09,"{
     ""company"": ""Stark Industries"",
     ""role"": ""Cybersecurity Analyst"",
     ""years_experience_required"": 3
-}",144,30,174,1.2731,gpt-4o-mini,,3.96e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",144,30,174,1.0167,gpt-4o-mini,,3.96e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing fields, and the extraction adheres to the requested fields perfectly.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",306,58,1.0663,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no inaccuracies or missing fields, and the extraction adheres to the requested fields perfectly.""
+}",306,63,1.3678,
 few_shot,j09,"{
     ""company"": ""Stark Industries"",
     ""role"": ""Cybersecurity Analyst"",
     ""years_experience_required"": 3
-}",338,30,368,1.2912,gpt-4o-mini,,6.87e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference. All requested fields are complete and adhere to the reference extraction.","{
+}",338,30,368,1.2406,gpt-4o-mini,,6.87e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, and the extraction adheres to the requested fields perfectly.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference. All requested fields are complete and adhere to the reference extraction.""
-}",306,60,0.9705,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, and the extraction adheres to the requested fields perfectly.""
+}",306,63,1.2835,
 structured,j09,"{
     ""company"": ""Stark Industries"",
     ""role"": ""Cybersecurity Analyst"",
     ""years_experience_required"": 3
-}",228,30,258,1.0465,gpt-4o-mini,,5.22e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",228,30,258,1.1787,gpt-4o-mini,,5.22e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference. All requested fields are complete and adhere to the reference extraction.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",306,58,1.0903,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference. All requested fields are complete and adhere to the reference extraction.""
+}",306,60,1.3021,
 cot,j09,"{
     ""company"": ""Stark Industries"",
     ""role"": ""Cybersecurity Analyst"",
     ""years_experience_required"": 3
-}",203,30,233,1.2765,gpt-4o-mini,,4.845e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.","{
+}",203,30,233,1.212,gpt-4o-mini,,4.845e-05,"{'company': 'Stark Industries', 'role': 'Cybersecurity Analyst', 'years_experience_required': 3}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference. All requested fields are complete and correct.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted. There are no discrepancies or missing fields, resulting in a perfect score.""
-}",306,58,1.0613,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted and match the reference. All requested fields are complete and correct.""
+}",306,56,1.2886,
 zero_shot,j10,"{
     ""company"": ""Cyberdyne Systems"",
     ""role"": ""AI/ML Research Scientist"",
     ""years_experience_required"": null
-}",152,32,184,1.0641,gpt-4o-mini,,4.2e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.","{
+}",152,32,184,1.0461,gpt-4o-mini,,4.2e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and experience requirement are all accurately extracted, and the extraction is complete and consistent with the reference.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.""
-}",317,64,1.1689,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and experience requirement are all accurately extracted, and the extraction is complete and consistent with the reference.""
+}",317,54,1.1966,
 few_shot,j10,"{
     ""company"": ""Cyberdyne Systems"",
     ""role"": ""AI/ML Research Scientist"",
     ""years_experience_required"": null
-}",346,32,378,1.3134,gpt-4o-mini,,7.11e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.","{
+}",346,32,378,1.1568,gpt-4o-mini,,7.11e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and the absence of a specific years of experience requirement are all accurately captured. The extraction is complete and adheres to the requested fields.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.""
-}",317,64,1.0884,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and the absence of a specific years of experience requirement are all accurately captured. The extraction is complete and adheres to the requested fields.""
+}",317,62,1.2127,
 structured,j10,"{
     ""company"": ""Cyberdyne Systems"",
     ""role"": ""AI/ML Research Scientist"",
     ""years_experience_required"": null
-}",236,32,268,1.0165,gpt-4o-mini,,5.46e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.","{
+}",236,32,268,1.3277,gpt-4o-mini,,5.46e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and the absence of a specific minimum experience requirement are all accurately captured. The extraction is complete and adheres to the requested fields.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.""
-}",317,64,1.1985,
+    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and the absence of a specific minimum experience requirement are all accurately captured. The extraction is complete and adheres to the requested fields.""
+}",317,61,2.3221,
 cot,j10,"{
     ""company"": ""Cyberdyne Systems"",
     ""role"": ""AI/ML Research Scientist"",
     ""years_experience_required"": null
-}",210,32,242,1.1237,gpt-4o-mini,,5.07e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.","{
+}",210,32,242,1.372,gpt-4o-mini,,5.07e-05,"{'company': 'Cyberdyne Systems', 'role': 'AI/ML Research Scientist', 'years_experience_required': None}",True,,"{'company': True, 'role': True, 'years_experience_required': True}",3,"{'company': True, 'role': True, 'years_experience_required': True}",3,25,"The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and experience requirement are all accurately captured, and the extraction is complete and consistent with the reference.","{
     ""score"": 25,
-    ""rationale"": ""The model extraction is fully correct and consistent with the reference extraction. The company name, job title, and minimum experience requirement are all accurately extracted, and the extraction is complete with all requested fields correctly filled. There are no inaccuracies or missing information.""
-}",317,64,1.19,
+    ""rationale"": ""The model extraction is fully correct and matches the reference extraction exactly. The company name, job title, and experience requirement are all accurately captured, and the extraction is complete and consistent with the reference.""
+}",317,54,1.1739,

@@ -45,3 +45,8 @@
 [10:55:32] [172.16.10.193][da197d82][ExtensionHostConnection] <79> Launched Extension Host Process.
 [10:55:32] [172.16.10.193][da197d82][ExtensionHostConnection] <79> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
 
+[12:45:54] [172.16.10.193][da197d82][ExtensionHostConnection] The client has reconnected.
+[12:45:59] [172.16.10.193][b5efd9fd][ManagementConnection] The client has reconnected.
+[13:10:21] [172.16.10.193][da197d82][ExtensionHostConnection] The client has reconnected.
+[13:10:34] [172.16.10.193][b5efd9fd][ManagementConnection] The client has reconnected.
+[13:15:29] [172.16.10.193][da197d82][ExtensionHostConnection] The client has reconnected.

@@ -38,3 +38,18 @@
 2026-11-09 10:55:41.437 [info] Environment refresh took 2649 milliseconds
 2026-11-09 10:55:41.445 [info] Python interpreter path: ./.venv/bin/python
 2026-11-09 10:55:43.499 [info] Starting Jedi language server for work.
+2026-11-09 11:53:00.003 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 11:53:00.005 [info] shell: bash
+2026-11-09 11:53:00.249 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 11:53:00.249 [info] shell: bash
+2026-11-09 12:10:23.036 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 12:10:23.036 [info] shell: bash
+2026-11-09 12:10:23.292 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 12:10:23.292 [info] shell: bash
+2026-11-09 12:28:30.233 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 12:28:30.233 [info] shell: bash
+2026-11-09 12:33:43.447 [info] Send text to terminal: source /voc/work/.venv/bin/activate
+2026-11-09 12:40:47.613 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 12:40:47.613 [info] shell: bash
+2026-11-09 12:57:10.311 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python /usr/local/lib/code-server-4.126.0/lib/vscode/extensions/ms-python.python-2026.4.0/python_files/printEnvVariables.py
+2026-11-09 12:57:10.311 [info] shell: bash

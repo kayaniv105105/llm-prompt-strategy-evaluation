@@ -9,38 +9,40 @@ This project compares four prompting strategies for structured information extra
 3. Structured / Role-Based prompting
 4. Chain-of-Thought (CoT) prompting
 
-The objective is to evaluate their impact on extraction accuracy, output consistency, API cost and latency.
+The objective is to understand how different prompting strategies affect extraction accuracy, output consistency, API cost, and response latency.
 
 ## Project Structure
 
 ```text
-MP1_PromptLab/
-├── data/
-│   ├── job_snippets.jsonl
-│   └── golden_set.jsonl
-├── learner/
-│   ├── MP1_FAQ.md
-│   └── MP1_Starter_Template.ipynb
-├── results/
-│   ├── judged_results.csv
-│   └── strategy_comparison.csv
-├── src/
-│   ├── __init__.py
-│   ├── config.py
-│   ├── cost_tracker.py
-│   ├── data_loader.py
-│   ├── evaluation.py
-│   ├── llm_client.py
-│   ├── llm_judge.py
-│   ├── prompts.py
-│   ├── runner.py
-│   └── schemas.py
-├── mp1_writeup.md
-├── requirements.txt
-└── README.md
+AI-RAG_MP1_PromptLab/
+├── mp1_prompt_lab.ipynb
+└── MP1_PromptLab/
+└── mp1_writeup.md/
+    ├── data/
+    │   ├── job_snippets.jsonl
+    │   └── golden_set.jsonl
+    ├── learner/
+    │   ├── MP1_FAQ.md
+    │   └── MP1_Starter_Template.ipynb
+    ├── results/
+    │   ├── judged_results.csv
+    │   └── strategy_comparison.csv
+    ├── src/
+    │   ├── __init__.py
+    │   ├── config.py
+    │   ├── cost_tracker.py
+    │   ├── data_loader.py
+    │   ├── evaluation.py
+    │   ├── llm_client.py
+    │   ├── llm_judge.py
+    │   ├── prompts.py
+    │   ├── runner.py
+    │   └── schemas.py
+    ├── requirements.txt
+    └── README.md
 ```
 
-The main experiment notebook, `mp1_prompt_lab_clean.ipynb`, is maintained in the workspace root.
+The main experiment notebook is located in the workspace root: `mp1_prompt_lab.ipynb`.
 
 ## Technology Stack
 
@@ -111,11 +113,11 @@ Do not commit API keys or other credentials to Git.
 
 ## Running the Experiment
 
-Open `mp1_prompt_lab_clean.ipynb` from the workspace root and execute the notebook cells in order.
+Open `mp1_prompt_lab.ipynb` from the workspace root and execute the notebook cells in order.
 
 The notebook loads and validates the datasets, executes the four prompting strategies, evaluates the extractions against the golden set, and runs the independent LLM judge.
 
-**Note:** The full extraction and judge cells make API calls and incur usage costs. Existing saved outputs can be inspected without rerunning these cells.
+**Note:** The extraction and judge evaluation cells make API calls and incur usage costs. Existing saved results can be inspected without rerunning these cells.
 
 ## Evaluation Metrics
 
@@ -129,13 +131,27 @@ The notebook loads and validates the datasets, executes the four prompting strat
 
 The experiment produced 40 extraction results and 40 successful judge evaluations.
 
-CoT achieved the highest average extraction accuracy (2.9/3) and judge score (24.9/25) in this dataset. Structured prompting achieved the lowest p50 latency, while Zero-shot prompting had the lowest extraction cost.
+| Strategy | Average Accuracy | Judge Score | Parse Rate | Extraction Cost (USD) | P50 Latency (s) |
+|---|---:|---:|---:|---:|---:|
+| CoT | 2.9 / 3 | 24.9 / 25 | 100% | 0.000489 | 1.170 |
+| Few-shot | 2.8 / 3 | 24.8 / 25 | 100% | 0.000693 | 1.224 |
+| Structured | 2.8 / 3 | 24.8 / 25 | 100% | 0.000528 | 1.225 |
+| Zero-shot | 2.8 / 3 | 24.8 / 25 | 100% | 0.000402 | 1.132 |
+
+### Key Observations
+
+- CoT achieved the highest average extraction accuracy and judge score.
+- Zero-shot was the fastest strategy and had the lowest extraction cost.
+- All four strategies achieved a 100% parsing success rate.
+- The accuracy and judge-score differences were small across the four strategies.
+
+The results are based on 10 job descriptions, so the observed differences should be treated as indicative rather than statistically conclusive.
 
 Detailed results are available in the `results/` directory.
 
 ## Deliverables
 
-- `mp1_prompt_lab_clean.ipynb` – experiment notebook
+- `mp1_prompt_lab.ipynb` – main experiment notebook
 - `src/` – reusable Python modules
 - `results/judged_results.csv` – detailed extraction and judge results
 - `results/strategy_comparison.csv` – strategy-wise comparison
