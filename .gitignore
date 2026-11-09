@@ -1,0 +1,13 @@
+# Ignore everything at workspace root
+/*
+
+# Keep MP1 project
+!/AI-RAG_MP1_PromptLab/
+!/AI-RAG_MP1_PromptLab/**
+
+# Keep assignment documents
+!/Week 5_Graded Mini Project Documents.zip
+!/Week 5_Graded Mini Project.docx
+
+# Keep root gitignore
+!/.gitignore
