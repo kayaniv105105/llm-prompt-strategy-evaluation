@@ -10,11 +10,11 @@ So, I would choose CoT when accuracy is the main priority and Zero-shot when cos
 
 ### 2. What surprised you?
 
-What surprised me most was how similar the results were across all four strategies. I initially expected Few-shot prompting to perform better because it provides examples to the model. However, it did not show any clear improvement over Zero-shot prompting.
+One thing that surprised me was how similar the results were across all four strategies. I initially expected Few-shot prompting to perform better because it provides examples to the model. However, it did not show a measurable improvement over Zero-shot prompting in this experiment.
 
-I also realised that a response can contain valid JSON and still have incorrect information. This is why checking only the response format is not enough. We also need to compare the extracted values against the expected results.
+Looking at individual results, most of the strict matching errors were related to company-name formatting in J02 and J08, while the job titles and experience requirements were extracted correctly. This highlighted how small formatting differences can affect strict accuracy even when the model understands the information.
 
-Another useful learning was that small formatting differences, such as extra punctuation in company names, can affect strict accuracy. To handle this, I added a normalization step to the evaluation code.
+Another important observation was J10, where the job description did not specify a minimum experience requirement. All four strategies correctly returned `null` instead of inventing a number. This was a useful test of how well the prompts handled missing information and avoided hallucinations.
 
 ### 3. For your capstone domain, which strategy would you reach for first?
 
