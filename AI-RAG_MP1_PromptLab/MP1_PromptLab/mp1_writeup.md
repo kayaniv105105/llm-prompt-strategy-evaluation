@@ -1,41 +1,23 @@
-# MP1 – Prompt Strategy Comparison and Analysis
+# MP1 – Reflection
 
-## 1. Experiment Overview
+### 1. Which strategy won, and on what dimension?
 
-The objective of this experiment was to compare four prompting strategies for structured information extraction from job descriptions: Zero-shot, Few-shot, Structured and Chain-of-Thought (CoT) prompting.
+Based on my results, **Chain of Thought (CoT) performed slightly better in terms of accuracy**. It achieved an average accuracy of 2.9 out of 3 and a judge score of 24.9 out of 25. The other three strategies scored 2.8 out of 3.
 
-A dataset of 10 job posting snippets and their corresponding golden reference records was used. Each strategy processed all 10 snippets using `gpt-4o-mini` with a temperature of 0.0, resulting in 40 extraction API calls. An independent evaluation was also performed using GPT-4o as an LLM judge.
+However, CoT was not the best in every area. Zero-shot had the lowest cost, while Structured prompting was the fastest, with a median response time of around 0.98 seconds. All four strategies achieved a 100% parsing success rate.
 
-## 2. Results and Key Findings
+### 2. What surprised you?
 
-CoT achieved the highest average extraction accuracy of 2.9 out of 3, while Zero-shot, Few-shot and Structured prompting each achieved 2.8 out of 3.
+One thing that surprised me was how similar the results were across all four strategies. I initially expected Few-shot prompting to perform better because it provides examples to the model. However, it did not show any real improvement over Zero-shot prompting.
 
-All four strategies achieved a 100% parsing success rate, demonstrating consistent compliance with the expected JSON structure and Pydantic schema.
+Another interesting observation was that most of the extraction mistakes were related to company name formatting, such as extra punctuation, rather than incorrect job titles or experience requirements. This showed me that even when the model understands the information correctly, small formatting differences can affect the final accuracy.
 
-CoT also achieved the highest average judge score of 24.9 out of 25. However, the difference from the other strategies, which scored 24.8, was marginal.
+### 3. For your capstone domain, which strategy would you reach for first?
 
-In terms of efficiency, Structured prompting recorded the lowest p50 latency at 0.982 seconds, while Zero-shot prompting had the lowest extraction cost at approximately $0.000402 for 10 requests.
+For my FinGuard AI capstone project, I would start with **Structured prompting**. My project involves monitoring financial data pipelines, identifying data quality issues and generating structured outputs that can be consumed by other agents and services. Structured prompting, combined with Pydantic validation, would make it easier to maintain consistent outputs. For more complex cases, such as identifying the root cause of a failed production batch, I would also experiment with CoT.
 
-An interesting observation was that the extraction errors were mainly related to company-name formatting, particularly trailing punctuation, rather than incorrect job titles or experience requirements.
+### 4. If you had another day, what would you try next?
 
-## 3. Winning Strategy
+I would first increase the dataset size and include more difficult examples, especially ambiguous job descriptions and different ways of expressing experience requirements. I would also try another model and compare whether the results change significantly.
 
-CoT was the best-performing strategy for extraction accuracy and judge score on this dataset. It is therefore the preferred approach when extraction quality is the primary objective.
-
-However, Structured prompting may be preferable when latency is important, while Zero-shot prompting offers the lowest extraction cost. The results demonstrate that the best strategy depends on the application's priorities rather than accuracy alone.
-
-## 4. Surprising Observation
-
-Despite using different prompting approaches, all four strategies achieved a 100% parsing success rate and very similar judge scores. This suggests that the task was relatively straightforward for the selected model and that more elaborate prompting did not produce a substantial improvement.
-
-## 5. Strategy for the Capstone Project
-
-For the capstone project, I would initially use Structured prompting for predictable and clearly defined extraction tasks. CoT-style reasoning guidance can be evaluated for more complex cases involving ambiguous or implicit requirements.
-
-The final choice should be driven by measured accuracy, latency and cost rather than assumptions about prompting techniques.
-
-## 6. Next Experiment
-
-The next experiment would increase the dataset size and include more challenging job descriptions containing experience ranges, ambiguous job titles, multiple company references and implicit experience requirements.
-
-I would also compare strict exact-match accuracy with punctuation-normalized accuracy to understand the impact of formatting differences on extraction quality.
+Another thing I would test is output normalization to handle small differences like extra punctuation. This would help me understand whether the model is actually extracting incorrect information or simply returning it in a slightly different format.

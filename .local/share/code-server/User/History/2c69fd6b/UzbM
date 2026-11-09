@@ -1,0 +1,71 @@
+updating readme and other files
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+# Your branch is up to date with 'origin/master'.
+#
+# Changes to be committed:
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-ac380aad1eda3484f866e473edac0778d81246c1b2d9055f027fba8a511f7ca4.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-e82e999521ae7421a44d4ac9004ccf411e1d16e9fb6fdf545a718e2903940667.pkl
+#	modified:   .ipython/profile_default/history.sqlite
+#	new file:   .local/share/code-server/User/History/-1ab27df4/entries.json
+#	new file:   .local/share/code-server/User/History/-1ab27df4/hG1o.md
+#	new file:   .local/share/code-server/User/History/-7a8f7d9/O0wX.md
+#	new file:   .local/share/code-server/User/History/-7a8f7d9/entries.json
+#	modified:   .local/share/code-server/User/History/2c69fd6b/entries.json
+#	new file:   .local/share/code-server/User/History/2c69fd6b/zx8J
+#	new file:   .local/share/code-server/User/History/2f0745fe/0e7N.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/0tnN.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/2UiD.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/405q.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/4t1k.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/5XzB.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/6RsC.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/DnKS.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/GHQ5.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/KCOn.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/Ku4p.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/MKfn.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/QCA5.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/Qzqp.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/TNdA.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/WoXn.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/ZFvk.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/entries.json
+#	new file:   .local/share/code-server/User/History/2f0745fe/fXsl.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/it98.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/mp0A.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/rtpZ.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/t8fF.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/thPG.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/vVOE.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/vpRb.ipynb
+#	new file:   .local/share/code-server/User/History/2f0745fe/wmeO.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/um6X.ipynb -> .local/share/code-server/User/History/5681312f/5aQp.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/FCkO.ipynb
+#	deleted:    .local/share/code-server/User/History/5681312f/HmfP.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/RYBO.ipynb -> .local/share/code-server/User/History/5681312f/IimF.ipynb
+#	renamed:    AI-RAG_MP1_PromptLab/mp1_prompt_lab.ipynb -> .local/share/code-server/User/History/5681312f/JR2w.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/UciA.ipynb -> .local/share/code-server/User/History/5681312f/Yvd8.ipynb
+#	modified:   .local/share/code-server/User/History/5681312f/entries.json
+#	new file:   .local/share/code-server/User/History/5681312f/jnzz.ipynb
+#	renamed:    .local/share/code-server/User/History/5681312f/QwMd.ipynb -> .local/share/code-server/User/History/5681312f/z3CP.ipynb
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/ms-python.python/Python Language Server.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/ms-python.python/Python.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/output_logging_20261107T074001/5-Jupyter.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/remoteexthost.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.git/Git.log
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/jupyter/runtime/kernel-v3cbd4ee9cdceb83831b0bc108907cf4c79fcb7e4e.json
+#	new file:   .local/share/jupyter/runtime/kernel-v3df9e0c29de255524ed036adea367eac80d1fe5aa.json
+#	new file:   .npm/_logs/2026-11-07T11_14_06_834Z-debug-0.log
+#	modified:   AI-RAG_MP1_PromptLab/MP1_PromptLab/README.md
+#	new file:   AI-RAG_MP1_PromptLab/MP1_PromptLab/mp1_writeup.md
+#	modified:   AI-RAG_MP1_PromptLab/MP1_PromptLab/results/judged_results.csv
+#	modified:   AI-RAG_MP1_PromptLab/MP1_PromptLab/results/strategy_comparison.csv
+#	new file:   AI-RAG_MP1_PromptLab/prompt_lab.ipynb
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20261107T073941/exthost1/vscode.git/Git.log
+#

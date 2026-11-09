@@ -15,3 +15,4 @@
 
 2026-11-07 09:08:18.081 [info] [172.16.10.193][22e09a45][ExtensionHostConnection] The client has reconnected.
 2026-11-07 09:08:19.002 [info] [172.16.10.193][ca9ecc10][ManagementConnection] The client has reconnected.
+2026-11-07 11:31:32.479 [info] [172.16.10.193][ca9ecc10][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

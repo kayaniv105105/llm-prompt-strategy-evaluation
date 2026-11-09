@@ -23,3 +23,25 @@
 
 [09:08:18] [172.16.10.193][22e09a45][ExtensionHostConnection] The client has reconnected.
 [09:08:19] [172.16.10.193][ca9ecc10][ManagementConnection] The client has reconnected.
+[11:31:32] [172.16.10.193][ca9ecc10][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[2026-11-09T10:55:20.265Z] info  code-server 4.126.0 2c06497ca93cab8ced876947c58e6b42be5a8210
+[2026-11-09T10:55:20.266Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-11-09T10:55:20.301Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-11-09T10:55:20.301Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-11-09T10:55:20.301Z] info    - Authentication is disabled
+[2026-11-09T10:55:20.302Z] info    - Not serving HTTPS
+[2026-11-09T10:55:20.302Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[10:55:21] 
+
+
+
+
+[reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[10:55:21] [AgentHostChannel] Registered unavailable IPC channel 'agentHostProxy': no --agent-host-bridge-port / --agent-host-bridge-path set.
+[10:55:21] Extension host agent started.
+[10:55:29] [172.16.10.193][b5efd9fd][ManagementConnection] New connection established.
+[10:55:32] [172.16.10.193][da197d82][ExtensionHostConnection] New connection established.
+[10:55:32] [172.16.10.193][da197d82][ExtensionHostConnection] Starting extension host process...
+[10:55:32] [172.16.10.193][da197d82][ExtensionHostConnection] <79> Launched Extension Host Process.
+[10:55:32] [172.16.10.193][da197d82][ExtensionHostConnection] <79> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
