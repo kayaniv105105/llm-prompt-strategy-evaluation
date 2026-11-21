@@ -133,15 +133,16 @@ The experiment produced 40 extraction results and 40 successful judge evaluation
 
 | Strategy | Average Accuracy | Judge Score | Parse Rate | Extraction Cost (USD) | P50 Latency (s) |
 |---|---:|---:|---:|---:|---:|
-| CoT | 2.9 / 3 | 24.9 / 25 | 100% | 0.000489 | 1.170 |
-| Few-shot | 2.8 / 3 | 24.8 / 25 | 100% | 0.000693 | 1.224 |
-| Structured | 2.8 / 3 | 24.8 / 25 | 100% | 0.000528 | 1.225 |
-| Zero-shot | 2.8 / 3 | 24.8 / 25 | 100% | 0.000402 | 1.132 |
+| CoT | 2.9 / 3 | 24.9 / 25 | 100% | 0.000489 | 0.956 |
+| Few-shot | 2.8 / 3 | 24.8 / 25 | 100% | 0.000693 | 1.079 |
+| Structured | 2.8 / 3 | 24.8 / 25 | 100% | 0.000528 | 1.002 |
+| Zero-shot | 2.8 / 3 | 24.8 / 25 | 100% | 0.000402 | 1.130 |
 
 ### Key Observations
 
 - CoT achieved the highest average extraction accuracy and judge score.
-- Zero-shot was the fastest strategy and had the lowest extraction cost.
+- CoT also had the lowest median latency in the latest run.
+- Zero-shot had the lowest extraction cost.
 - All four strategies achieved a 100% parsing success rate.
 - The accuracy and judge-score differences were small across the four strategies.
 
