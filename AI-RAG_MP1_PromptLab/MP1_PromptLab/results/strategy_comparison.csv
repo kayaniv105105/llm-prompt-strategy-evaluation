@@ -1,5 +1,5 @@
 strategy,total_records,average_accuracy,parse_rate,average_judge_score,extraction_cost_usd,p50_latency_seconds
-cot,10,2.9,100.0,24.9,0.000489,1.17
-few_shot,10,2.8,100.0,24.8,0.000693,1.224
-structured,10,2.8,100.0,24.8,0.000528,1.225
-zero_shot,10,2.8,100.0,24.8,0.000402,1.132
+cot,10,2.9,100.0,24.9,0.000489,0.956
+few_shot,10,2.8,100.0,24.8,0.000693,1.079
+structured,10,2.8,100.0,24.8,0.000528,1.002
+zero_shot,10,2.8,100.0,24.8,0.000402,1.13
