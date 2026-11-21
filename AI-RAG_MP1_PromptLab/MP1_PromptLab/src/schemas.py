@@ -7,8 +7,9 @@ class JobExtraction(BaseModel):
     company: str = Field(description="Hiring company name")
     role: str = Field(description="Job title")
     years_experience_required: int | None = Field(
-        description="Minimum required experience in years, or None"
-    )
+    ge=0,
+    description="Minimum required experience in years, or None"
+)
 
 
 class JudgeEvaluation(BaseModel):

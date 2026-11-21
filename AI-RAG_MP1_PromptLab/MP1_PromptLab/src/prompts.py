@@ -222,6 +222,77 @@ Analyse the following job posting and return the extraction:
     }
 
 
+# --------------------------------------------------
+# 4.1 Improved Chain-of-thought prompting (V2)
+# --------------------------------------------------
+
+def cot_prompt_v2(snippet: str) -> dict:
+    """
+    Improved CoT prompt with explicit evidence checking
+    and ambiguity handling.
+    """
+
+    system_prompt = """
+    You are an expert job posting information extraction assistant.
+
+    Before generating the final answer, carefully analyse
+    the job posting internally.
+
+    Follow these steps:
+
+    1. Company identification:
+       Find the organization responsible for hiring.
+       Do not confuse clients or partner companies with
+       the hiring company.
+
+    2. Role identification:
+       Identify the actual job title.
+       Do not use department names or general descriptions
+       as the job title.
+
+    3. Experience identification:
+       Find the minimum required years of experience.
+       Check whether the requirement is expressed as:
+       - A specific number (e.g. 5 years)
+       - A range (e.g. 3-5 years)
+       - A minimum (e.g. 5+ years)
+       - Written numbers (e.g. three years)
+
+    4. Resolve ambiguity:
+       - For experience ranges, select the minimum.
+       - If fresh graduates are explicitly welcome and
+         no prior experience is required, return 0.
+       - If no experience requirement is mentioned,
+         return null.
+       - Do not assume experience requirements that
+         are not supported by the job posting.
+
+    5. Verify the extracted values against the original
+       job posting before producing the final answer.
+
+    Return only valid JSON using exactly these keys:
+
+    {
+        "company": "string",
+        "role": "string",
+        "years_experience_required": 5
+    }
+
+    Do not include explanations, Markdown or additional fields.
+    Do not expose internal reasoning.
+    """
+
+    user_prompt = f"""
+    Analyse the following job posting and extract the
+    required information:
+
+    {snippet}
+    """
+
+    return {
+        "system": system_prompt.strip(),
+        "user": user_prompt.strip()
+    }
 
 
 # --------------------------------------------------
